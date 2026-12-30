@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#304C89">
+  <meta name="description" content="Ruang TKA SMP 2027 — Matriks, Fungsi Komposisi, Fungsi Invers, Barisan dan Deret.">
+  <title>Ruang TKA SMP 2027</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@850;500&family=DM+Sans:wght@850;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"></script>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
+  <header class="topbar">
+    <a class="brand" href="#" id="brandHome" aria-label="Beranda">
+      <span class="brand-mark" id="brandShort">MT</span><span><b id="brandTop">TRY OUT</b><small id="brandBottom">ASAS—11 · MATEMATIKA</small></span>
+    </a>
+    <div class="top-meta"><span class="live-dot"></span><span id="topLabel">RUANG LATIHAN AKADEMIK</span><span class="top-divider"></span><span id="todayLabel">INDONESIA</span></div>
+    <button class="icon-btn" id="resetAll" title="Atur ulang progres" aria-label="Atur ulang progres">↺</button>
+  </header>
+
+  <main id="app">
+    <section class="view active" id="homeView">
+      <div class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-line"></span> SIMULASI TKA · SMP 2027</div>
+          <h1 id="headline"><span id="headlineLine1">Latih kemampuanmu.</span><br><em id="headlineLine2">Siap hadapi TKA.</em></h1>
+          <p class="hero-desc" id="heroDescription">Bank soal dan ringkasan materi Matematika Kelas XI sesuai kisi-kisi ASAS: Matriks (13 soal), Fungsi Komposisi (7 soal), Fungsi Invers (6 soal), serta Barisan dan Deret (14 soal).</p>
+          <div class="hero-actions">
+            <button class="primary-btn" id="exploreBtn">Pilih paket <span>↗</span></button>
+            <button class="secondary-btn" id="scrollMateriBtn">Kisi-kisi &amp; Materi</button>
+            <span class="micro-note">85 BUTIR · 3 MATA UJI · 180 MENIT</span>
+          </div>
+        </div>
+        <div class="hero-art">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="archive-card">
+            <div class="archive-top"><span id="archiveTopLeft">SKEMA ASAS XI</span><span id="archiveTopRight">2027 / 01</span></div>
+            <div class="archive-symbol" id="archiveSymbol">85<span id="archiveMonth">SOAL</span></div>
+            <div class="archive-rule"></div>
+            <div class="archive-caption" id="archiveCaption">MATRIKS · FUNGSI<br>KOMPOSISI &amp; INVERS<br>BARISAN &amp; DERET</div>
+            <div class="archive-foot"><span id="archiveFootLeft">BANK SOAL MATEMATIKA</span><span id="archiveFootRight">INDONESIA</span></div>
+          </div>
+          <div class="floating-stamp"><span id="floatingStampLabel">PAKET</span><br><b id="floatingStampNumber">05</b></div>
+          <div class="hero-index" id="heroIndex">FIG. 01 — TKA SMP 2027 KELAS XI</div>
+        </div>
+      </div>
+
+      <div class="stats-strip" id="statsStrip">
+        <div><span class="stat-num" id="statPackages">05</span><span class="stat-label" id="statLabelPackages">PAKET LATIHAN</span></div>
+        <div><span class="stat-num" id="statQuestions">200</span><span class="stat-label" id="statLabelQuestions">BUTIR SOAL</span></div>
+        <div><span class="stat-num" id="statOptionCount">05</span><span class="stat-label" id="statLabelThird">PILIHAN</span></div>
+        <div><span class="stat-num" id="statIndicators">85</span><span class="stat-label" id="statLabelIndicators">SOAL / PAKET</span></div>
+      </div>
+
+      <section class="section-block" id="kisiMateri">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span><span>KOMPOSISI SIMULASI TKA</span></div><h2>Struktur Materi &amp; Ujian</h2></div>
+          <p>Simulasi terdiri dari tiga mata uji berdasarkan bank soal TKA SMP 2027 yang kamu lampirkan.</p>
+        </div>
+        <div class="kisi-grid">
+          <div class="kisi-card"><b>30 Soal</b><span>Bahasa Indonesia</span><small>Pemahaman bacaan, ide pokok, informasi tersurat dan tersirat, serta penalaran kebahasaan sesuai bank soal.</small></div>
+          <div class="kisi-card"><b>30 Soal</b><span>Bahasa Inggris</span><small>Reading comprehension, vocabulary, inference, dan pemahaman teks berbahasa Inggris.</small></div>
+          <div class="kisi-card"><b>25 Soal</b><span>Matematika</span><small>Penalaran matematis dan pemecahan masalah berdasarkan soal pada dokumen sumber.</small></div>
+          <div class="kisi-card"><b>180 Menit</b><span>Durasi simulasi</span><small>Kerjakan ketiga mata uji dalam satu sesi. Jenis soal mencakup pilihan ganda, pilihan ganda kompleks, dan benar/salah.</small></div>
+        </div>
+        <div class="materi-grid">
+          <article class="materi-card">
+            <h4>1. Matriks (13 Soal)</h4>
+            <ul>
+              <li><b>Transpos ($A^T$):</b> Menukar baris menjadi kolom. Dua matriks sama jika ordonya sama dan elemen seletak bernilai sama.</li>
+              <li><b>Perkalian Matriks:</b> $A_{m 	imes n} \cdot B_{n 	imes p} = C_{m 	imes p}$ (jumlah kolom $A$ harus sama dengan jumlah baris $B$).</li>
+              <li><b>Determinan &amp; Invers $2	imes 2$:</b> Jika $A = egin{pmatrix} a &amp; b \ c &amp; d \end{pmatrix}$, maka $\det(A) = ad - bc$. Matriks singular jika $\det(A) = 0$.</li>
+            </ul>
+            <div class="formula-box">A⁻¹ = 1/(ad − bc) · [[d, −b], [−c, a]] &nbsp;|&nbsp; AX = B ⇒ X = A⁻¹B</div>
+          </article>
+          <article class="materi-card">
+            <h4>2. Fungsi Komposisi (7 Soal)</h4>
+            <ul>
+              <li><b>Definisi:</b> $(f \circ g)(x) = f(g(x))$ dikerjakan dari fungsi sebelah kanan ($g$) terlebih dahulu, lalu disubstitusikan ke $f$.</li>
+              <li><b>Sifat Komposisi:</b> Tidak komutatif ($f \circ g 
+e g \circ f$), bersifat asosiatif $((f \circ g) \circ h)(x) = (f \circ (g \circ h))(x)$.</li>
+              <li><b>Mencari Fungsi Kiri:</b> Jika $g(x)$ dan $(f \circ g)(x)$ diketahui, gunakan pemisalan $u = g(x)$ untuk menemukan $f(u)$.</li>
+            </ul>
+            <div class="formula-box">(f ∘ g)(x) = f(g(x)) &nbsp;|&nbsp; Syarat akar √u: u ≥ 0</div>
+          </article>
+          <article class="materi-card">
+            <h4>3. Fungsi Invers (6 Soal)</h4>
+            <ul>
+              <li><b>Langkah Umum:</b> Ubah $y = f(x)$, nyatakan $x$ dalam $y$, lalu ganti $y$ menjadi $x$ untuk memperoleh $f^{-1}(x)$.</li>
+              <li><b>Sifat Nilai Invers:</b> $f^{-1}(k) = a \iff f(a) = k$ (lebih cepat tanpa mencari rumus invers terlebih dahulu).</li>
+              <li><b>Invers Komposisi:</b> $(g \circ f)^{-1}(x) = (f^{-1} \circ g^{-1})(x)$.</li>
+            </ul>
+            <div class="formula-box">f(x) = (ax + b)/(cx + d) ⇒ f⁻¹(x) = (−dx + b)/(cx − a)</div>
+          </article>
+          <article class="materi-card">
+            <h4>4. Barisan dan Deret (14 Soal)</h4>
+            <ul>
+              <li><b>Aritmetika (beda $b = U_n - U_{n-1}$):</b> $U_n = a + (n - 1)b$ dan $S_n = rac{n}{2}(2a + (n - 1)b) = rac{n}{2}(a + U_n)$.</li>
+              <li><b>Geometri (rasio $r = U_n / U_{n-1}$):</b> $U_n = a \cdot r^{n-1}$ dan $S_n = rac{a(r^n - 1)}{r - 1}$ untuk $r 
+e 1$.</li>
+              <li><b>Tak Hingga &amp; Keuangan:</b> Konvergen jika $-1 &lt; r &lt; 1$ dengan $S_\infty = rac{a}{1 - r}$. Bunga tunggal: $M_n = M_0(1 + n \cdot i)$; Bunga majemuk: $M_n = M_0(1 + i)^n$.</li>
+            </ul>
+            <div class="formula-box">S∞ = a / (1 − r) &nbsp;|&nbsp; Lintasan bola: L = h₀ · (1 + r)/(1 − r)</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block" id="packages">
+        <div class="section-heading">
+          <div><div class="eyebrow"><span class="eyebrow-line"></span><span id="packageSectionEyebrow">PILIH RUANG LATIHAN</span></div><h2 id="packageSectionTitle">Daftar paket</h2></div>
+          <p id="packageSectionDescription">Kerjakan sesuai ritmemu. Progres setiap paket tersimpan otomatis di perangkat ini.</p>
+        </div>
+        <div class="package-grid" id="packageGrid"></div>
+      </section>
+
+      <section class="lower-grid">
+        <div class="note-panel">
+          <div class="eyebrow" id="guideEyebrow">PANDUAN PENGERJAAN</div>
+          <h3 id="guideTitle">Ruang yang tenang<br>untuk berpikir logis.</h3>
+          <div class="guide-row"><span id="guideLabel1">01</span><p id="guideItem1">Setiap paket terdiri atas 85 butir soal sesuai komposisi kisi-kisi ASAS Matematika Kelas XI.</p></div>
+          <div class="guide-row"><span id="guideLabel2">02</span><p id="guideItem2">Notasi matematika, matriks, dan rumus tampil langsung di layar beserta pembahasan tiap nomor.</p></div>
+          <div class="guide-row"><span id="guideLabel3">03</span><p id="guideItem3">Mode ujian layar penuh dan deteksi perpindahan tab aktif otomatis selama pengerjaan paket.</p></div>
+        </div>
+        <div class="progress-panel">
+          <div class="eyebrow" id="progressEyebrow">REKAM JEJAK</div>
+          <h3 id="progressTitle">Progres latihan</h3>
+          <div class="overall-number" id="overallPercent">0<span>%</span></div>
+          <div class="progress-track"><i id="overallBar"></i></div>
+          <div class="progress-caption"><span id="overallDone">0 dari 200 soal terjawab</span><span id="packageDone">0/5 paket selesai</span></div>
+          <div class="mini-bars" id="miniBars"></div>
+        </div>
+      </section>
+    </section>
+
+    <section class="view" id="quizView">
+      <div class="quiz-topline">
+        <button class="back-link" id="backHome">← Kembali ke paket</button>
+        <div class="quiz-meta"><span id="quizPackageName">SIMULASI TKA</span><span class="meta-dot"></span><span id="quizTypeMeta">85 SOAL</span><span class="meta-dot"></span><b id="timer">03:00:00</b></div>
+      </div>
+      <div class="quiz-layout">
+        <aside class="question-rail">
+          <div class="rail-head"><span>NAVIGASI SOAL</span><span id="railCount">01 / 85</span></div>
+          <div class="rail-progress"><i id="railProgress"></i></div>
+          <div class="question-map" id="questionMap"></div>
+          <div class="rail-legend"><span><i class="legend-current"></i> Aktif</span><span><i class="legend-done"></i> Terjawab</span></div>
+          <div class="rail-bottom"><span id="railBrand">TKA SMP 2027 / SIMULASI</span><span id="railYear">2027</span></div>
+        </aside>
+        <section class="question-stage">
+          <div class="question-head">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span><span id="questionTopic">MATRIKS</span></div><div class="question-count">PERTANYAAN <b id="questionNumber">01</b><span> / 85</span></div></div>
+            <div class="type-pill" id="typePill">BERAGAM JENIS SOAL</div>
+          </div>
+          <div class="question-card" id="questionCard">
+            <div class="question-kicker" id="questionKicker">BACA SOAL DAN HITUNG DENGAN CERMAT</div>
+            <div class="question-stem" id="questionStem"></div>
+            <div class="question-image-wrap" id="questionImageWrap" hidden><img id="questionImage" alt="Gambar soal" /><div id="imagePlaceholder" class="image-placeholder" hidden></div></div>
+            <h2 id="questionText" class="visually-hidden"></h2>
+            <p class="select-hint" id="selectHint">Pilih satu jawaban yang paling tepat.</p>
+            <div class="options-list" id="optionsList"></div>
+            <div class="answer-feedback" id="answerFeedback" hidden></div>
+            <div class="question-footer">
+              <span id="answeredStatus">BELUM DIJAWAB</span>
+              <div class="footer-actions">
+                <button class="secondary-btn" id="prevQuestion">Sebelumnya</button>
+                <button class="primary-btn" id="submitAnswer">Periksa jawaban <span>↗</span></button>
+                <button class="primary-btn" id="nextQuestion">Berikutnya <span>→</span></button><button class="secondary-btn" id="finishExam">Kumpulkan</button>
+              </div>
+            </div>
+          </div>
+          <div class="stage-foot"><span id="stageFooterLeft">SIMULASI TKA SMP 2027</span><span id="stageFooterRight">BAHASA INDONESIA · BAHASA INGGRIS · MATEMATIKA</span></div>
+        </section>
+      </div>
+    </section>
+
+    <section class="view" id="resultView">
+      <div class="result-wrap">
+        <button class="back-link" id="resultHome">← Kembali ke dashboard</button>
+        <div class="result-hero">
+          <div class="eyebrow"><span class="eyebrow-line"></span> HASIL PENGERJAAN</div>
+          <div class="result-title"><h1 id="resultTitle">Paket A</h1><div class="result-score" id="resultScore">0</div></div>
+          <p id="resultMessage">Hasil latihanmu telah tercatat.</p>
+        </div>
+        <div class="result-stats">
+          <div><span id="correctCount">0</span><small>BENAR</small></div>
+          <div><span id="wrongCount">0</span><small>KURANG TEPAT</small></div>
+          <div><span id="accuracyCount">0%</span><small>AKURASI</small></div>
+          <div><span id="answeredCount">85/85</span><small>SOAL SELESAI</small></div>
+        </div>
+        <div class="result-columns">
+          <div class="result-review">
+            <div class="section-heading compact"><div><div class="eyebrow">TINJAUAN JAWABAN</div><h2>Catatan hasil &amp; pembahasan</h2></div></div>
+            <div id="reviewList"></div>
+          </div>
+          <div class="result-side">
+            <div class="result-side-card"><div class="eyebrow">LANGKAH SELANJUTNYA</div><h3>Perkuat bagian<br>yang belum mantap.</h3><p>Baca kembali pembahasan tiap nomor, lalu lanjutkan ke paket berikutnya untuk menguji pemahaman.</p><button class="primary-btn" id="nextPackage">Lihat hasil <span>↗</span></button><button class="text-btn" id="repeatPackage">Ulangi paket ini</button></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="modal-backdrop" id="checkpointModal" hidden>
+    <div class="checkpoint-modal">
+      <button class="modal-close" id="closeCheckpoint">×</button>
+      <div class="eyebrow" id="checkpointEyebrow">EVALUASI BERKALA</div>
+      <div class="checkpoint-number" id="checkpointNumber">10</div>
+      <h2 id="checkpointTitle">Berhenti sejenak.<br>Periksa ketelitian hitungmu.</h2>
+      <p id="checkpointText">Kamu telah menyelesaikan sepuluh soal pertama.</p>
+      <div class="checkpoint-actions"><button class="primary-btn" id="continueCheckpoint">Lanjutkan pengerjaan <span>→</span></button></div>
+    </div>
+  </div>
+
+  <div class="integrity-backdrop" id="integrityWarning" hidden role="alertdialog" aria-modal="true" aria-labelledby="integrityTitle">
+    <div class="integrity-modal">
+      <div class="integrity-mark">!</div>
+      <div class="eyebrow">PERINGATAN SISTEM UJIAN</div>
+      <h2 id="integrityTitle">Perpindahan tab terdeteksi.</h2>
+      <p id="integrityMessage">Kamu terdeteksi meninggalkan halaman ujian. Tetap fokus dan kerjakan ujian pada halaman ini.</p>
+      <div class="integrity-count"><span>JUMLAH PELANGGARAN</span><strong id="violationCount">01</strong></div>
+      <p class="integrity-note">Suara peringatan akan diputar. Tekan tombol di bawah untuk melanjutkan dan mengaktifkan kembali mode layar penuh.</p>
+      <div class="integrity-actions">
+        <button class="primary-btn" id="resumeExam">Saya mengerti — lanjutkan <span>→</span></button>
+        <button class="text-btn integrity-replay" id="replayAlert">Putar ulang audio peringatan</button>
+      </div>
+    </div>
+  </div>
+  <audio id="alertAudio" src="allert.mpeg" preload="auto"></audio>
+  <div class="toast" id="toast"></div>
+  <footer class="site-footer"><span id="footerLeft">TRY OUT ASAS · MATEMATIKA XI</span><span id="footerMiddle">BANK SOAL TKA SMP 2027</span><span id="footerRight">85 SOAL · 180 MENIT</span></footer>
+  <script src="app.js"></script>
+</body>
+</html>

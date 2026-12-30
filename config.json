@@ -1,0 +1,105 @@
+{
+  "siteTitle": "TRY OUT",
+  "edition": "ASAS—11",
+  "subject": "MATEMATIKA",
+  "courseLabel": "MATEMATIKA WAJIB & LANJUT · KELAS XI",
+  "topLabel": "RUANG LATIHAN AKADEMIK",
+  "locationLabel": "INDONESIA",
+  "headlineLine1": "Bernalar terstruktur.",
+  "headlineLine2": "Siap hadapi ASAS.",
+  "heroDescription": "Bank soal dan ringkasan materi Matematika Kelas XI sesuai kisi-kisi ASAS: Matriks (13 soal), Fungsi Komposisi (7 soal), Fungsi Invers (6 soal), serta Barisan dan Deret (14 soal).",
+  "heroEyebrow": "MATEMATIKA · KELAS XI (FASE F)",
+  "archiveTitle": "ARSIP ASAS MATEMATIKA",
+  "archiveDate": "2026 / XI",
+  "archiveSymbol": "40",
+  "archiveMonth": "SOAL",
+  "archiveCaption": "MATRIKS · FUNGSI\\nKOMPOSISI & INVERS\\nBARISAN & DERET",
+  "archiveFooterLeft": "SKEMA SOAL ASAS",
+  "archiveFooterRight": "KELAS XI",
+  "figureCaption": "FIG. 01 — BANK SOAL MATEMATIKA XI",
+  "packageCountLabel": "PAKET LATIHAN",
+  "questionCountLabel": "BUTIR SOAL",
+  "indicatorCountLabel": "SOAL / PAKET",
+  "packages": [
+    {
+      "id": "A",
+      "name": "Paket A"
+    },
+    {
+      "id": "B",
+      "name": "Paket B"
+    },
+    {
+      "id": "C",
+      "name": "Paket C"
+    },
+    {
+      "id": "D",
+      "name": "Paket D"
+    },
+    {
+      "id": "E",
+      "name": "Paket E"
+    }
+  ],
+  "questionsPerPackage": 40,
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D",
+    "E"
+  ],
+  "questionImagePrefix": "gambar",
+  "imageFolder": "assets/soal",
+  "answerFolder": "kunci-jawaban",
+  "answerKeyFile": "kunci.json",
+  "answerMode": "single",
+  "checkpointEvery": 10,
+  "footerLeft": "TRY OUT ASAS · MATEMATIKA XI",
+  "footerMiddle": "BANK SOAL & RINGKASAN MATERI",
+  "footerRight": "BUILT FOR FOCUSED LEARNING",
+  "questionInstruction": "Pilih satu jawaban yang paling tepat.",
+  "checkpointTitle": "Berhenti sejenak.\\nPeriksa ketelitian hitungmu.",
+  "checkpointDescription": "Kamu telah menyelesaikan 10 soal. Cek kembali langkah aljabar dan lanjutkan dengan fokus.",
+  "brandShort": "MT",
+  "brandTop": "TRY OUT",
+  "brandBottom": "ASAS—11 · MATEMATIKA",
+  "sectionEyebrow": "PILIH RUANG LATIHAN",
+  "packageSectionTitle": "Daftar paket",
+  "packageSectionDescription": "Setiap paket memuat 40 soal terstruktur sesuai kisi-kisi ASAS lengkap dengan kunci dan pembahasan.",
+  "guideEyebrow": "PANDUAN PENGERJAAN",
+  "guideTitle": "Ruang yang tenang\\nuntuk berpikir logis.",
+  "guideItems": [
+    "Setiap paket terdiri atas 40 butir soal sesuai komposisi kisi-kisi ASAS Matematika Kelas XI.",
+    "Notasi matematika, matriks, dan rumus tampil langsung di layar beserta pembahasan tiap nomor.",
+    "Mode ujian layar penuh dan deteksi perpindahan tab aktif otomatis selama pengerjaan paket."
+  ],
+  "progressEyebrow": "REKAM JEJAK",
+  "progressTitle": "Progres latihan",
+  "resultEyebrow": "HASIL PENGERJAAN",
+  "resultMessageStrong": "Pemahamanmu sudah kuat. Pertahankan ketelitian dan lanjutkan latihan.",
+  "questionKicker": "BACA SOAL DAN HITUNG DENGAN CERMAT",
+  "questionStatusUnanswered": "BELUM DIJAWAB",
+  "questionStatusAnswered": "JAWABAN TERSIMPAN",
+  "packageCardDescription": "40 Soal · Teks & Notasi Matematika",
+  "archiveTopLeft": "SKEMA ASAS XI",
+  "archiveTopRight": "2026 / 01",
+  "archiveFootLeft": "BANK SOAL MATEMATIKA",
+  "archiveFootRight": "INDONESIA",
+  "floatingStampLabel": "PAKET",
+  "heroIndex": "FIG. 01 — ASAS MATEMATIKA KELAS XI",
+  "statLabelPackages": "PAKET LATIHAN",
+  "statLabelQuestions": "BUTIR SOAL",
+  "statLabelThird": "PILIHAN",
+  "statLabelIndicators": "SOAL / PAKET",
+  "checkpointEyebrow": "EVALUASI BERKALA",
+  "examMetaLabel": "ASAS MATEMATIKA",
+  "quizTypeLabel": "PILIHAN GANDA",
+  "questionImageAlt": "Ilustrasi pendukung soal",
+  "guideItemLabels": [
+    "01",
+    "02",
+    "03"
+  ]
+}

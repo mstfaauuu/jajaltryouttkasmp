@@ -1,0 +1,1 @@
+JSON valid; 85 soal; 30 Bahasa Indonesia, 30 Bahasa Inggris, 25 Matematika. JavaScript syntax and ZIP integrity checked separately. Browser end-to-end test not performed.

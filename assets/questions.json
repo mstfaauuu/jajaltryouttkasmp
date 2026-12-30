@@ -1,0 +1,2365 @@
+[
+  {
+    "id": "indonesia-1",
+    "subject": "indonesia",
+    "number": 1,
+    "topic": "Ide Pokok - PG - L1",
+    "type": "pg",
+    "stem": "Ide pokok paragraf tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bahaya penggunaan plastik sekali pakai bagi kesehatan siswa."
+      },
+      {
+        "id": "B",
+        "text": "Upaya sekolah mengurangi sampah plastik melalui program membawa tumbler."
+      },
+      {
+        "id": "C",
+        "text": "Peran OSIS dalam membangun fasilitas air minum gratis."
+      },
+      {
+        "id": "D",
+        "text": "Penurunan jumlah sampah di lingkungan perkotaan."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Inti paragraf membahas program membawa tumbler untuk menekan sampah plastik di sekolah.",
+    "context": "Pengelolaan sampah plastik di lingkungan sekolah menjadi tantangan yang mendesak. Setiap hari, ratusan kemasan makanan dan minuman sekali pakai menumpuk di tempat pembuangan sementara sekolah. Untuk mengatasi hal tersebut, OSIS meluncurkan program “Satu Botol, Sejuta Manfaat”. Melalui program ini, setiap siswa diwajibkan membawa botol minum isi ulang (tumbler) dan tempat makan dari rumah. Pihak sekolah juga menyediakan stasiun pengisian air minum gratis di tiga sudut koridor. Hasilnya, dalam satu bulan pertama, volume sampah plastik di sekolah turun hingga 45%."
+  },
+  {
+    "id": "indonesia-2",
+    "subject": "indonesia",
+    "number": 2,
+    "topic": "Informasi Tersurat & Tersirat - Kategori Benar/Salah - L2",
+    "type": "bs",
+    "stem": "Berdasarkan teks informasi tentang program “Satu Botol, Sejuta Manfaat”, tentukan benar atau salah untuk setiap pernyataan.",
+    "options": [],
+    "answer": [
+      "B",
+      "S",
+      "B"
+    ],
+    "statements": [
+      "Program membawa tumbler diinisiasi oleh OSIS.",
+      "Penurunan sampah plastik sebesar 45% terjadi dalam satu minggu.",
+      "Sekolah menyediakan stasiun pengisian air minum gratis."
+    ],
+    "explanation": "Program diinisiasi OSIS (Benar); penurunan 45% terjadi dalam satu bulan, bukan satu minggu (Salah); sekolah menyediakan isi ulang air gratis (Benar).",
+    "context": "Pengelolaan sampah plastik di lingkungan sekolah menjadi tantangan yang mendesak. Setiap hari, ratusan kemasan makanan dan minuman sekali pakai menumpuk di tempat pembuangan sementara sekolah. Untuk mengatasi hal tersebut, OSIS meluncurkan program “Satu Botol, Sejuta Manfaat”. Melalui program ini, setiap siswa diwajibkan membawa botol minum isi ulang (tumbler) dan tempat makan dari rumah. Pihak sekolah juga menyediakan stasiun pengisian air minum gratis di tiga sudut koridor. Hasilnya, dalam satu bulan pertama, volume sampah plastik di sekolah turun hingga 45%."
+  },
+  {
+    "id": "indonesia-3",
+    "subject": "indonesia",
+    "number": 3,
+    "topic": "Makna Kata - PG - L1",
+    "type": "pg",
+    "stem": "Makna kata \"mendesak\" pada kalimat pertama teks tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sangat penting dan perlu segera ditangani."
+      },
+      {
+        "id": "B",
+        "text": "Mendorong secara fisik agar berpindah tempat."
+      },
+      {
+        "id": "C",
+        "text": "Memaksa seseorang untuk mengikuti aturan baru."
+      },
+      {
+        "id": "D",
+        "text": "Terjadi secara berulang-ulang setiap waktu. Penggunaan gawai secara berlebihan sebelum waktu tidur dapat mengganggu kualitas istirahat remaja. Cahaya biru dari layar ponsel menekan produksi hormon melatonin, yaitu hormon yang memberi sinyal kepada tubuh bahwa sudah waktunya beristirahat. Selain itu, arus informasi dari media sosial membuat pikiran tetap aktif sehingga sulit terlelap. Untuk menjaga kebugaran di sekolah keesokan harinya, para ahli menyarankan agar gawai dimatikan setidaknya satu jam sebelum tidur."
+      }
+    ],
+    "answer": "A",
+    "explanation": "\"Mendesak\" dalam konteks masalah lingkungan berarti sangat penting dan perlu segera ditangani.",
+    "context": "Pengelolaan sampah plastik di lingkungan sekolah menjadi tantangan yang mendesak. Setiap hari, ratusan kemasan makanan dan minuman sekali pakai menumpuk di tempat pembuangan sementara sekolah. Untuk mengatasi hal tersebut, OSIS meluncurkan program “Satu Botol, Sejuta Manfaat”. Melalui program ini, setiap siswa diwajibkan membawa botol minum isi ulang (tumbler) dan tempat makan dari rumah. Pihak sekolah juga menyediakan stasiun pengisian air minum gratis di tiga sudut koridor. Hasilnya, dalam satu bulan pertama, volume sampah plastik di sekolah turun hingga 45%."
+  },
+  {
+    "id": "indonesia-4",
+    "subject": "indonesia",
+    "number": 4,
+    "topic": "Tujuan Teks - PG - L2",
+    "type": "pg",
+    "stem": "Tujuan utama penulis menyampaikan paragraf tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mempromosikan aplikasi pengatur waktu tidur pada ponsel."
+      },
+      {
+        "id": "B",
+        "text": "Melarang remaja memiliki akun media sosial di usia sekolah."
+      },
+      {
+        "id": "C",
+        "text": "Menjelaskan dampak penggunaan gawai sebelum tidur dan cara mengatasinya."
+      },
+      {
+        "id": "D",
+        "text": "Menceritakan pengalaman pribadi penulis saat kurang tidur."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Teks menjelaskan dampak negatif gawai sebelum tidur beserta saran mengatasinya.",
+    "context": "Penggunaan gawai secara berlebihan sebelum waktu tidur dapat mengganggu kualitas istirahat remaja. Cahaya biru dari layar ponsel menekan produksi hormon melatonin, yaitu hormon yang memberi sinyal kepada tubuh bahwa sudah waktunya beristirahat. Selain itu, arus informasi dari media sosial membuat pikiran tetap aktif sehingga sulit terlelap. Untuk menjaga kebugaran di sekolah keesokan harinya, para ahli menyarankan agar gawai dimatikan setidaknya satu jam sebelum tidur."
+  },
+  {
+    "id": "indonesia-5",
+    "subject": "indonesia",
+    "number": 5,
+    "topic": "Hubungan Sebab-Akibat - PG - L2",
+    "type": "pg",
+    "stem": "Berdasarkan teks, mengapa cahaya biru dari layar ponsel membuat remaja sulit tidur?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Meningkatkan suhu ruangan di kamar tidur."
+      },
+      {
+        "id": "B",
+        "text": "Menyebabkan baterai ponsel cepat habis di malam hari."
+      },
+      {
+        "id": "C",
+        "text": "Membuat mata menjadi lebih sehat dan segar."
+      },
+      {
+        "id": "D",
+        "text": "Menghambat produksi hormon melatonin yang mengatur rasa kantuk."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Cahaya biru menekan produksi hormon melatonin yang memberi sinyal rasa kantuk.",
+    "context": "Penggunaan gawai secara berlebihan sebelum waktu tidur dapat mengganggu kualitas istirahat remaja. Cahaya biru dari layar ponsel menekan produksi hormon melatonin, yaitu hormon yang memberi sinyal kepada tubuh bahwa sudah waktunya beristirahat. Selain itu, arus informasi dari media sosial membuat pikiran tetap aktif sehingga sulit terlelap. Untuk menjaga kebugaran di sekolah keesokan harinya, para ahli menyarankan agar gawai dimatikan setidaknya satu jam sebelum tidur."
+  },
+  {
+    "id": "indonesia-6",
+    "subject": "indonesia",
+    "number": 6,
+    "topic": "Evaluasi Pernyataan - PGK - L3",
+    "type": "pgk",
+    "stem": "Pilihlah semua pernyataan yang SESUAI dengan isi teks di atas (bisa lebih dari satu):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hormon melatonin berfungsi memberi sinyal kepada tubuh untuk beristirahat."
+      },
+      {
+        "id": "B",
+        "text": "Menjelajahi media sosial sebelum tidur membantu pikiran menjadi lebih tenang."
+      },
+      {
+        "id": "C",
+        "text": "Gawai disarankan dimatikan minimal satu jam sebelum tidur."
+      },
+      {
+        "id": "D",
+        "text": "Kualitas istirahat yang baik tidak berpengaruh pada kebugaran di sekolah. Pagi itu hujan turun cukup deras. Rina berdiri di depan teras rumahnya sambil menatap jam tangan. Ia khawatir terlambat mengikuti ujian praktik. Tanpa diduga, sebuah mobil berhenti di depan pagar. Pak Darto, tetangganya, membuka kaca jendela dan berkata, \"Ayo, Rin, bareng Bapak sekalian lewat depan sekolahmu!\" Rina tersenyum lega dan segera mengucapkan terima kasih."
+      }
+    ],
+    "answer": [
+      "A",
+      "C"
+    ],
+    "explanation": "Melatonin mengatur sinyal istirahat (A) dan gawai sebaiknya dimatikan minimal 1 jam sebelum tidur (C).",
+    "context": "Penggunaan gawai secara berlebihan sebelum waktu tidur dapat mengganggu kualitas istirahat remaja. Cahaya biru dari layar ponsel menekan produksi hormon melatonin, yaitu hormon yang memberi sinyal kepada tubuh bahwa sudah waktunya beristirahat. Selain itu, arus informasi dari media sosial membuat pikiran tetap aktif sehingga sulit terlelap. Untuk menjaga kebugaran di sekolah keesokan harinya, para ahli menyarankan agar gawai dimatikan setidaknya satu jam sebelum tidur."
+  },
+  {
+    "id": "indonesia-7",
+    "subject": "indonesia",
+    "number": 7,
+    "topic": "Watak Tokoh - PG - L2",
+    "type": "pg",
+    "stem": "Watak tokoh Pak Darto dalam kutipan cerita tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peduli dan suka menolong"
+      },
+      {
+        "id": "B",
+        "text": "Tegas dan disiplin"
+      },
+      {
+        "id": "C",
+        "text": "Sabar dan pendiam"
+      },
+      {
+        "id": "D",
+        "text": "Ramah namun terburu-buru"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Pak Darto berinisiatif menawarkan tumpangan saat hujan deras.",
+    "context": "Pagi itu hujan turun cukup deras. Rina berdiri di depan teras rumahnya sambil menatap jam tangan. Ia khawatir terlambat mengikuti ujian praktik. Tanpa diduga, sebuah mobil berhenti di depan pagar. Pak Darto, tetangganya, membuka kaca jendela dan berkata, “Ayo, Rin, bareng Bapak sekalian lewat depan sekolahmu!” Rina tersenyum lega dan segera mengucapkan terima kasih."
+  },
+  {
+    "id": "indonesia-8",
+    "subject": "indonesia",
+    "number": 8,
+    "topic": "Latar & Suasana - PG - L1",
+    "type": "pg",
+    "stem": "Latar tempat, waktu, dan perubahan suasana yang tepat dalam kutipan cerita tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Halaman sekolah, siang hari, dari gembira menjadi sedih."
+      },
+      {
+        "id": "B",
+        "text": "Teras rumah, pagi hari, dari cemas menjadi lega."
+      },
+      {
+        "id": "C",
+        "text": "Di dalam mobil, sore hari, dari marah menjadi tenang."
+      },
+      {
+        "id": "D",
+        "text": "Ruang ujian, pagi hari, dari takut menjadi bingung."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Cerita berlatar teras rumah pada pagi hari; Rina awalnya cemas lalu lega.",
+    "context": "Pagi itu hujan turun cukup deras. Rina berdiri di depan teras rumahnya sambil menatap jam tangan. Ia khawatir terlambat mengikuti ujian praktik. Tanpa diduga, sebuah mobil berhenti di depan pagar. Pak Darto, tetangganya, membuka kaca jendela dan berkata, “Ayo, Rin, bareng Bapak sekalian lewat depan sekolahmu!” Rina tersenyum lega dan segera mengucapkan terima kasih."
+  },
+  {
+    "id": "indonesia-9",
+    "subject": "indonesia",
+    "number": 9,
+    "topic": "Nilai Moral / Amanat - PG - L2",
+    "type": "pg",
+    "stem": "Nilai moral yang dapat diteladani dari kutipan tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Menghindari hujan agar tidak kehujanan saat ujian."
+      },
+      {
+        "id": "B",
+        "text": "Mengandalkan tetangga setiap kali akan berangkat sekolah."
+      },
+      {
+        "id": "C",
+        "text": "Selalu memantau jam tangan agar tidak bosan menunggu."
+      },
+      {
+        "id": "D",
+        "text": "Peka terhadap kesulitan orang lain di sekitar dan rela membantu. Data Minat Kegiatan Ekstrakurikuler Kelas IX SMP Harapan (Total: 120 siswa): Ekstrakurikuler                                   Jumlah Siswa Pramuka                                           30 siswa Futsal/Basket                                     36 siswa Ekstrakurikuler                                   Jumlah Siswa Paduan Suara                                      18 siswa Karya Ilmiah Remaja (KIR)                         24 siswa Jurnalistik                                       12 siswa"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Sikap Pak Darto menunjukkan kepekaan dan kepedulian terhadap tetangga yang kesulitan.",
+    "context": "Pagi itu hujan turun cukup deras. Rina berdiri di depan teras rumahnya sambil menatap jam tangan. Ia khawatir terlambat mengikuti ujian praktik. Tanpa diduga, sebuah mobil berhenti di depan pagar. Pak Darto, tetangganya, membuka kaca jendela dan berkata, “Ayo, Rin, bareng Bapak sekalian lewat depan sekolahmu!” Rina tersenyum lega dan segera mengucapkan terima kasih."
+  },
+  {
+    "id": "indonesia-10",
+    "subject": "indonesia",
+    "number": 10,
+    "topic": "Membaca Data / Inferensi - PG - L2",
+    "type": "pg",
+    "stem": "Pernyataan yang paling tepat berdasarkan tabel data di atas adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jumlah peminat KIR sama dengan jumlah gabungan peminat Jurnalistik dan Paduan Suara."
+      },
+      {
+        "id": "B",
+        "text": "Futsal/Basket menjadi ekstrakurikuler dengan peminat terbanyak, yaitu 30% dari total siswa."
+      },
+      {
+        "id": "C",
+        "text": "Peminat Pramuka lebih sedikit dibandingkan peminat Karya Ilmiah Remaja."
+      },
+      {
+        "id": "D",
+        "text": "Setengah dari seluruh siswa kelas IX memilih Paduan Suara."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Peminat Futsal/Basket paling banyak: 36 dari 120 siswa = (36/120) × 100% = 30%.",
+    "context": "Data Minat Kegiatan Ekstrakurikuler Kelas IX SMP Harapan (Total: 120 siswa): Pramuka 30 siswa; Futsal/Basket 36 siswa; Paduan Suara 18 siswa; Karya Ilmiah Remaja (KIR) 24 siswa; Jurnalistik 12 siswa."
+  },
+  {
+    "id": "indonesia-11",
+    "subject": "indonesia",
+    "number": 11,
+    "topic": "Analisis Data - Kategori Benar/Salah - L3",
+    "type": "bs",
+    "stem": "Berdasarkan tabel minat kegiatan ekstrakurikuler kelas IX SMP Harapan, tentukan benar atau salah untuk setiap pernyataan.",
+    "options": [],
+    "answer": [
+      "B",
+      "S",
+      "B"
+    ],
+    "statements": [
+      "Peminat Futsal/Basket berjumlah tiga kali lipat peminat Jurnalistik.",
+      "Selisih peminat Pramuka dan Paduan Suara adalah 10 siswa.",
+      "Persentase peminat Jurnalistik adalah 10% dari total siswa."
+    ],
+    "explanation": "36 = 3 × 12 (Benar); selisih Pramuka & Paduan Suara = 30 - 18 = 12, bukan 10 (Salah); Jurnalistik = 12/120 = 10% (Benar).",
+    "context": "Data Minat Kegiatan Ekstrakurikuler Kelas IX SMP Harapan (Total: 120 siswa): Pramuka 30 siswa; Futsal/Basket 36 siswa; Paduan Suara 18 siswa; Karya Ilmiah Remaja (KIR) 24 siswa; Jurnalistik 12 siswa."
+  },
+  {
+    "id": "indonesia-12",
+    "subject": "indonesia",
+    "number": 12,
+    "topic": "Teks Prosedur - PG - L2",
+    "type": "pg",
+    "stem": "Perhatikan langkah acak cara membuat kompos sederhana berikut: (1) Tutup wadah rapat-rapat dan diamkan selama 2–3 minggu. (2) Siapkan wadah berlubang dan masukkan sampah organik seperti daun kering serta sisa sayuran. (3) Aduk campuran tersebut setiap tiga hari sekali agar proses pembusukan merata. (4) Tambahkan sedikit tanah dan air secukupnya agar kelembapan terjaga. Urutan langkah yang tepat adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "(2) - (4) - (3) - (1)"
+      },
+      {
+        "id": "B",
+        "text": "(2) - (4) - (1) - (3)"
+      },
+      {
+        "id": "C",
+        "text": "(4) - (2) - (1) - (3)"
+      },
+      {
+        "id": "D",
+        "text": "(2) - (3) - (4) - (1)"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Urutan logis membuat kompos: (2) siapkan bahan → (4) tambah tanah & air → (3) aduk rutin → (1) tutup & diamkan."
+  },
+  {
+    "id": "indonesia-13",
+    "subject": "indonesia",
+    "number": 13,
+    "topic": "Majas - PG - L2",
+    "type": "pg",
+    "stem": "Kalimat berikut yang mengandung majas personifikasi adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suara petir itu menggelegar membelah angkasa."
+      },
+      {
+        "id": "B",
+        "text": "Ombak di pantai itu berlarian mengejar langkah kaki kami."
+      },
+      {
+        "id": "C",
+        "text": "Semangatnya menyala bagaikan api yang tak pernah padam."
+      },
+      {
+        "id": "D",
+        "text": "Ia menjadi bintang kelas berkat kerja kerasnya selama ini."
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"Ombak berlarian mengejar langkah kaki\" memberi sifat manusia pada benda mati (personifikasi)."
+  },
+  {
+    "id": "indonesia-14",
+    "subject": "indonesia",
+    "number": 14,
+    "topic": "Majas - PG - L2",
+    "type": "pg",
+    "stem": "Perhatikan kalimat berikut: \"Suaranya menggelegar membelah angkasa saat memimpin yel-yel kelas.\" Majas yang digunakan dalam kalimat tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Metafora"
+      },
+      {
+        "id": "B",
+        "text": "Personifikasi"
+      },
+      {
+        "id": "C",
+        "text": "Litotes"
+      },
+      {
+        "id": "D",
+        "text": "Hiperbola"
+      }
+    ],
+    "answer": "D",
+    "explanation": "\"Menggelegar membelah angkasa\" adalah ungkapan melebih-lebihkan (hiperbola)."
+  },
+  {
+    "id": "indonesia-15",
+    "subject": "indonesia",
+    "number": 15,
+    "topic": "Kalimat Efektif - PGK - L3",
+    "type": "pgk",
+    "stem": "Pilihlah semua kalimat yang merupakan kalimat efektif (bisa lebih dari satu):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Para siswa-siswi diwajibkan menghadiri upacara bendera hari Senin."
+      },
+      {
+        "id": "B",
+        "text": "Pemerintah memperbaiki jembatan yang rusak akibat banjir."
+      },
+      {
+        "id": "C",
+        "text": "Karena bangun kesiangan, maka Dini terlambat tiba di sekolah."
+      },
+      {
+        "id": "D",
+        "text": "Ibu membeli sayur, buah, dan ikan di pasar tradisional."
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "Kalimat A pleonasme (\"para siswa-siswi\"); kalimat C pemborosan konjungsi (\"karena ... maka\")."
+  },
+  {
+    "id": "indonesia-16",
+    "subject": "indonesia",
+    "number": 16,
+    "topic": "Teks Tanggapan / Fakta vs Opini - PG - L2",
+    "type": "pg",
+    "stem": "Perhatikan kalimat berikut: (1) Gunung Merapi terletak di perbatasan Jawa Tengah dan Daerah Istimewa Yogyakarta. (2) Pemandangan matahari terbit dari puncak gunung itu terasa sangat menakjubkan. (3) Indonesia merdeka pada tanggal 17 Agustus 1945. (4) Menurut saya, belajar berkelompok jauh lebih menyenangkan daripada belajar sendiri. Kalimat yang merupakan fakta ditunjukkan oleh nomor...",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1) dan (2)"
+      },
+      {
+        "id": "B",
+        "text": "(2) dan (4)"
+      },
+      {
+        "id": "C",
+        "text": "(1) dan (3)"
+      },
+      {
+        "id": "D",
+        "text": "(3) dan (4)"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Kalimat (1) dan (3) adalah fakta yang dapat dibuktikan secara objektif."
+  },
+  {
+    "id": "indonesia-17",
+    "subject": "indonesia",
+    "number": 17,
+    "topic": "Kebahasaan / EYD - PG - L1",
+    "type": "pg",
+    "stem": "Penulisan huruf kapital dan tanda baca yang tepat terdapat pada kalimat...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pada hari senin, kami akan berkunjung ke rumah nenek di bandung."
+      },
+      {
+        "id": "B",
+        "text": "Ibu bertanya, \"kapan kamu akan berangkat ke sekolah, Nak?\""
+      },
+      {
+        "id": "C",
+        "text": "Sungai bengawan solo adalah sungai terpanjang di Pulau jawa."
+      },
+      {
+        "id": "D",
+        "text": "Adik membeli dua kilogram apel, satu ikat bayam, dan sebotol madu."
+      }
+    ],
+    "answer": "D",
+    "explanation": "A salah (Senin, Bandung harus kapital); B salah (\"Kapan\" harus kapital); C salah (Bengawan Solo, Jawa harus kapital)."
+  },
+  {
+    "id": "indonesia-18",
+    "subject": "indonesia",
+    "number": 18,
+    "topic": "Kebahasaan / Kata Depan \"di\" - PG - L2",
+    "type": "pg",
+    "stem": "Penggunaan \"di\" sebagai kata depan yang tepat terdapat pada kalimat...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Buku catatan itu disimpan oleh Sari dirumah."
+      },
+      {
+        "id": "B",
+        "text": "Acara pentas seni akan dilaksanakan di aula sekolah."
+      },
+      {
+        "id": "C",
+        "text": "Sampah organik harus di pisah dari sampah plastik."
+      },
+      {
+        "id": "D",
+        "text": "Bunga mawar itu di tanam ayah di halaman depan."
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"di aula sekolah\" adalah kata depan penunjuk tempat sehingga ditulis terpisah (di rumah, dipisah, ditanam)."
+  },
+  {
+    "id": "indonesia-19",
+    "subject": "indonesia",
+    "number": 19,
+    "topic": "Simpulan Paragraf - PG - L3",
+    "type": "pg",
+    "stem": "Tidur cukup selama 7–8 jam setiap malam sangat penting bagi remaja. Saat tidur, otak memproses informasi yang dipelajari sepanjang hari dan menyimpannya ke dalam memori jangka panjang. Sebaliknya, kurang tidur dapat menurunkan konsentrasi dan membuat tubuh mudah lelah saat mengikuti pelajaran di sekolah. Simpulan yang paling tepat untuk paragraf tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tidur cukup berperan penting dalam menjaga daya ingat dan konsentrasi belajar remaja."
+      },
+      {
+        "id": "B",
+        "text": "Remaja sebaiknya belajar di malam hari agar cepat hafal."
+      },
+      {
+        "id": "C",
+        "text": "Kelelahan di sekolah hanya disebabkan oleh tugas yang menumpuk."
+      },
+      {
+        "id": "D",
+        "text": "Otak remaja berhenti bekerja sepenuhnya ketika sedang tidur."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Simpulan mencakup gagasan utama manfaat tidur cukup bagi daya ingat dan konsentrasi remaja."
+  },
+  {
+    "id": "indonesia-20",
+    "subject": "indonesia",
+    "number": 20,
+    "topic": "Kata Baku KBBI - PG - L1",
+    "type": "pg",
+    "stem": "Kelompok kata baku seluruhnya menurut KBBI adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apotik, antre, risiko"
+      },
+      {
+        "id": "B",
+        "text": "Apotek, antri, resiko"
+      },
+      {
+        "id": "C",
+        "text": "Apotek, antre, risiko"
+      },
+      {
+        "id": "D",
+        "text": "Apotik, antri, resiko"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Bentuk baku menurut KBBI adalah apotek, antre, dan risiko."
+  },
+  {
+    "id": "indonesia-21",
+    "subject": "indonesia",
+    "number": 21,
+    "topic": "Konjungsi Antarkalimat - PG - L2",
+    "type": "pg",
+    "stem": "Tim basket sekolah berlatih keras selama tiga bulan penuh. ______, mereka belum berhasil melaju ke babak final tahun ini. Konjungsi yang tepat untuk melengkapi kalimat rumpang tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Oleh karena itu"
+      },
+      {
+        "id": "B",
+        "text": "Selain itu"
+      },
+      {
+        "id": "C",
+        "text": "Selanjutnya"
+      },
+      {
+        "id": "D",
+        "text": "Namun"
+      }
+    ],
+    "answer": "D",
+    "explanation": "\"Namun\" menyatakan hubungan pertentangan antara berlatih keras dan belum lolos ke final."
+  },
+  {
+    "id": "indonesia-22",
+    "subject": "indonesia",
+    "number": 22,
+    "topic": "Teks Berita / Unsur 5W+1H - PG - L1",
+    "type": "pg",
+    "stem": "Hujan deras disertai angin kencang melanda Kabupaten Gunungkidul pada Selasa sore (12/1/2027). Akibatnya, dua batang pohon besar tumbang di ruas jalan utama. Petugas BPBD bersama warga segera mengevakuasi dahan yang menutup jalan sehingga lalu lintas kembali lancar dua jam kemudian. Informasi yang TIDAK tercantum dalam teks berita tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Peristiwa yang terjadi (pohon tumbang akibat hujan deras dan angin kencang)."
+      },
+      {
+        "id": "B",
+        "text": "Waktu peristiwa terjadi (Selasa sore, 12 Januari 2027)."
+      },
+      {
+        "id": "C",
+        "text": "Tempat peristiwa terjadi (ruas jalan utama di Kabupaten Gunungkidul)."
+      },
+      {
+        "id": "D",
+        "text": "Besarnya kerugian materiil akibat peristiwa tersebut."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Teks berita memuat apa, kapan, di mana, siapa, dan mengapa, tetapi tidak menyebutkan nominal kerugian materiil."
+  },
+  {
+    "id": "indonesia-23",
+    "subject": "indonesia",
+    "number": 23,
+    "topic": "Teks Deskripsi / Citraan - PG - L2",
+    "type": "pg",
+    "stem": "Taman kota di sudut desa itu tampak asri setiap pagi. Barisan pohon trembesi membentang teduh di sepanjang jalur pejalan kaki. Wangi bunga melati semerbak terbawa angin sepoi-sepoi. Citraan (imaji) yang dominan dalam paragraf tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Penglihatan dan penciuman"
+      },
+      {
+        "id": "B",
+        "text": "Pendengaran dan pengecapan"
+      },
+      {
+        "id": "C",
+        "text": "Pengecapan dan perabaan"
+      },
+      {
+        "id": "D",
+        "text": "Pendengaran dan penciuman"
+      }
+    ],
+    "answer": "A",
+    "explanation": "\"Tampak asri, barisan pohon\" (penglihatan) dan \"wangi bunga melati\" (penciuman)."
+  },
+  {
+    "id": "indonesia-24",
+    "subject": "indonesia",
+    "number": 24,
+    "topic": "Teks Persuasi - Kategori Benar/Salah - L2",
+    "type": "bs",
+    "stem": "Berdasarkan teks persuasi tentang penghematan air bersih, tentukan benar atau salah untuk setiap pernyataan.",
+    "options": [],
+    "answer": [
+      "T",
+      "F",
+      "T"
+    ],
+    "statements": [
+      "Teks tersebut bertujuan mengajak pembaca menghemat air bersih.",
+      "Penulis menyarankan membiarkan keran mengalir saat menggosok gigi.",
+      "Kalimat terakhir menyajikan argumentasi penguat untuk meyakinkan pembaca."
+    ],
+    "explanation": "Mengajak hemat air (Benar); bukan membiarkan keran mengalir, melainkan mematikan (Salah); kalimat terakhir adalah argumen penguat (Benar)."
+  },
+  {
+    "id": "indonesia-25",
+    "subject": "indonesia",
+    "number": 25,
+    "topic": "Teks Tanggapan / Santun - PG - L2",
+    "type": "pg",
+    "stem": "Manakah kalimat berikut yang merupakan tanggapan santun disertai alasan logis terhadap usulan penambahan jam baca di perpustakaan sekolah?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Usulan itu tidak masuk akal dan hanya menyita waktu istirahat siswa saja."
+      },
+      {
+        "id": "B",
+        "text": "Saya tidak peduli apakah jam baca ditambah atau tidak karena saya jarang ke perpustakaan."
+      },
+      {
+        "id": "C",
+        "text": "Saya setuju dengan penambahan jam baca karena membantu siswa mencari referensi tugas, asalkan jadwalnya tidak mengganggu waktu makan siang."
+      },
+      {
+        "id": "D",
+        "text": "Pokoknya jam baca harus ditambah sekarang juga tanpa perlu dipertimbangkan lagi."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Mengemukakan persetujuan dengan alasan logis dan catatan konstruktif secara santun."
+  },
+  {
+    "id": "indonesia-26",
+    "subject": "indonesia",
+    "number": 26,
+    "topic": "Puisi - PG - L2",
+    "type": "pg",
+    "stem": "Daun kering jatuh melayang, Menari pelan di ujung senja. Tak ada duka yang tinggal panjang, Setiap gugur menumbuhkan asa. Makna baris terakhir puisi \"Setiap gugur menumbuhkan asa\" adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Musim kemarau membuat semua pohon mati selamanya."
+      },
+      {
+        "id": "B",
+        "text": "Setiap kehilangan atau akhir selalu membawa harapan baru."
+      },
+      {
+        "id": "C",
+        "text": "Daun yang jatuh tidak pernah dapat tumbuh kembali."
+      },
+      {
+        "id": "D",
+        "text": "Senja hari adalah waktu terbaik untuk memetik daun kering."
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"Gugur\" melambangkan akhir/kehilangan dan \"asa\" berarti harapan."
+  },
+  {
+    "id": "indonesia-27",
+    "subject": "indonesia",
+    "number": 27,
+    "topic": "Kalimat Pasif - PG - L2",
+    "type": "pg",
+    "stem": "Bentuk kalimat pasif yang tepat dari kalimat \"Siswa kelas IX mengumpulkan tugas laporan praktikum kemarin.\" adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kemarin siswa kelas IX telah mengumpulkan tugas laporan praktikum."
+      },
+      {
+        "id": "B",
+        "text": "Tugas laporan praktikum mengumpulkan siswa kelas IX kemarin."
+      },
+      {
+        "id": "C",
+        "text": "Oleh siswa kelas IX, kemarin tugas laporan praktikum akan dikumpulkan."
+      },
+      {
+        "id": "D",
+        "text": "Tugas laporan praktikum dikumpulkan oleh siswa kelas IX kemarin."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Pola kalimat pasif: Objek menjadi subjek + di- + oleh pelaku + keterangan waktu."
+  },
+  {
+    "id": "indonesia-28",
+    "subject": "indonesia",
+    "number": 28,
+    "topic": "Kepaduan Paragraf / Kalimat Sumbang - PGK - L3",
+    "type": "pgk",
+    "stem": "Perhatikan kalimat-kalimat berikut: (1) Perpustakaan sekolah merupakan sumber belajar yang sangat bermanfaat bagi siswa. (2) Selain buku pelajaran, tersedia pula koleksi fiksi, ensiklopedia, dan majalah ilmiah. (3) Harga buah mangga di pasar tradisional cenderung naik menjelang akhir tahun. (4) Oleh karena itu, siswa dianjurkan memanfaatkan waktu luang untuk membaca di perpustakaan. (5) Kantin sekolah juga baru saja mengganti meja dan kursi dengan bahan kayu jati. Pilihlah semua kalimat yang SUMBANG (tidak padu dengan gagasan utama paragraf):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Kalimat (2)"
+      },
+      {
+        "id": "B",
+        "text": "Kalimat (3)"
+      },
+      {
+        "id": "C",
+        "text": "Kalimat (4)"
+      },
+      {
+        "id": "D",
+        "text": "Kalimat (5)"
+      }
+    ],
+    "answer": [
+      "B",
+      "D"
+    ],
+    "explanation": "Kalimat (3) tentang harga mangga dan (5) tentang kursi kantin tidak berkaitan dengan topik perpustakaan."
+  },
+  {
+    "id": "indonesia-29",
+    "subject": "indonesia",
+    "number": 29,
+    "topic": "Teks Fabel - PG - L2",
+    "type": "pg",
+    "stem": "Semut bekerja keras mengumpulkan makanan sejak musim kemarau. Sementara itu, Belalang asyik bernyanyi sepanjang hari. Ketika musim hujan tiba, Belalang kelaparan karena tidak memiliki persediaan. Melihat hal itu, Semut tetap membagi sedikit makanannya sambil mengingatkan Belalang agar bersiap lebih awal pada musim berikutnya. Simpulan karakter dan tindakan tokoh Semut yang paling tepat adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Memadukan sikap disiplin dalam mempersiapkan masa depan dengan kepedulian sosial."
+      },
+      {
+        "id": "B",
+        "text": "Mengabaikan kesulitan teman karena berbeda kebiasaan."
+      },
+      {
+        "id": "C",
+        "text": "Mengajari Belalang cara bernyanyi agar bisa mendapat makanan."
+      },
+      {
+        "id": "D",
+        "text": "Menyalahkan Belalang tanpa mau memberi pertolongan sama sekali."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Semut bersikap disiplin menyiapkan persediaan sekaligus tetap peduli kepada Belalang."
+  },
+  {
+    "id": "indonesia-30",
+    "subject": "indonesia",
+    "number": 30,
+    "topic": "Evaluasi Tanda Baca EYD V - Kategori Benar/Salah - L3",
+    "type": "bs",
+    "stem": "Nilailah ketepatan penggunaan tanda baca pada tiga kalimat berikut.",
+    "options": [],
+    "answer": [
+      "T",
+      "T",
+      "F"
+    ],
+    "statements": [
+      "Penggunaan tanda baca pada kalimat (I) sudah tepat.",
+      "Penggunaan tanda titik dua (:) pada kalimat (II) tepat untuk merinci perlengkapan.",
+      "Penggunaan tanda titik koma (;) sebelum kata “tetapi” pada kalimat (III) sudah tepat."
+    ],
+    "explanation": "Pembahasan mengikuti kunci jawaban pada dokumen sumber."
+  },
+  {
+    "id": "inggris-1",
+    "subject": "inggris",
+    "number": 1,
+    "topic": "Short Notice - PG - L1",
+    "type": "pg",
+    "stem": "\"KEEP SILENT. EXAM IN PROGRESS.\" Where can you usually find this notice?",
+    "options": [
+      {
+        "id": "A",
+        "text": "At a school canteen"
+      },
+      {
+        "id": "B",
+        "text": "In front of an examination room"
+      },
+      {
+        "id": "C",
+        "text": "Inside a public swimming pool"
+      },
+      {
+        "id": "D",
+        "text": "At a bus station \"To all Grade 9 students: Please submit your Science Project report to Mr. Arif at the Science Lab no later than Friday, February 12, 2027, at 2:00 PM. Late submissions will not be accepted without a valid reason. Thank you.\""
+      }
+    ],
+    "answer": "B",
+    "explanation": "\"Keep silent. Exam in progress.\" biasa dipasang di depan ruang ujian."
+  },
+  {
+    "id": "inggris-2",
+    "subject": "inggris",
+    "number": 2,
+    "topic": "Purpose of Announcement - PG - L2",
+    "type": "pg",
+    "stem": "What is the purpose of the announcement?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To invite students to join a Science Club."
+      },
+      {
+        "id": "B",
+        "text": "To inform students about the deadline for submitting a Science Project report."
+      },
+      {
+        "id": "C",
+        "text": "To explain how to do the Science experiment in the lab."
+      },
+      {
+        "id": "D",
+        "text": "To congratulate students for finishing their project."
+      }
+    ],
+    "answer": "B",
+    "explanation": "Pengumuman memberi tahu tenggat waktu pengumpulan laporan proyek IPA.",
+    "context": "Announcement: “To all Grade 9 students: Please submit your Science Project report to Mr. Arif at the Science Lab no later than Friday, February 12, 2027, at 2:00 PM. Late submissions will not be accepted without a valid reason. Thank you.”"
+  },
+  {
+    "id": "inggris-3",
+    "subject": "inggris",
+    "number": 3,
+    "topic": "Specific Information - PG - L2",
+    "type": "pg",
+    "stem": "Based on the announcement above, what will happen if a student submits the report on Monday, February 15, 2027, without a valid reason?",
+    "options": [
+      {
+        "id": "A",
+        "text": "It will receive extra points."
+      },
+      {
+        "id": "B",
+        "text": "Mr. Arif will extend the deadline until March."
+      },
+      {
+        "id": "C",
+        "text": "It will not be accepted."
+      },
+      {
+        "id": "D",
+        "text": "The student can submit it to the library instead. Last Sunday, my family and I went to Pantai Parangtritis. We left home at 7:00 AM by car. The traffic was quite smooth, so we arrived at 8:30 AM. When we got there, the weather was sunny and breezy. My younger brother and I played in the sand and flew a kite, while my parents relaxed under an umbrella. Before going home at 3:00 PM, we bought some fried fish and fresh coconut water. We felt tired, but it was an unforgettable weekend."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Disebutkan \"Late submissions will not be accepted without a valid reason.\"",
+    "context": "Announcement: “To all Grade 9 students: Please submit your Science Project report to Mr. Arif at the Science Lab no later than Friday, February 12, 2027, at 2:00 PM. Late submissions will not be accepted without a valid reason. Thank you.”"
+  },
+  {
+    "id": "inggris-4",
+    "subject": "inggris",
+    "number": 4,
+    "topic": "Detailed Information - PG - L1",
+    "type": "pg",
+    "stem": "How long did the trip from the writer's home to Pantai Parangtritis take?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 hour"
+      },
+      {
+        "id": "B",
+        "text": "1.5 hours"
+      },
+      {
+        "id": "C",
+        "text": "2 hours"
+      },
+      {
+        "id": "D",
+        "text": "2.5 hours"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Berangkat 7:00 AM, tiba 8:30 AM → durasi 1,5 jam (1.5 hours).",
+    "context": "Recount Text: “Last Sunday, my family and I went to Pantai Parangtritis. We left home at 7:00 AM by car. The traffic was quite smooth, so we arrived at 8:30 AM. When we got there, the weather was sunny and breezy. My younger brother and I played in the sand and flew a kite, while my parents relaxed under an umbrella. Before going home at 3:00 PM, we bought some fried fish and fresh coconut water. We felt tired, but it was an unforgettable weekend.”"
+  },
+  {
+    "id": "inggris-5",
+    "subject": "inggris",
+    "number": 5,
+    "topic": "Reading Comprehension - Kategori True/False - L2",
+    "type": "bs",
+    "stem": "Based on the recount text about the family trip to Pantai Parangtritis, decide whether each statement is true or false.",
+    "options": [],
+    "answer": [
+      "F",
+      "F",
+      "T"
+    ],
+    "statements": [
+      "The writer's family went to the beach on Saturday.",
+      "The writer’s parents played in the sand and flew a kite.",
+      "The writer bought fried fish and coconut water before leaving."
+    ],
+    "explanation": "Hari Minggu/Sunday, bukan Saturday (False); yang bermain pasir & layang-layang adalah penulis dan adiknya (False); membeli ikan goreng & air kelapa sebelum pulang (True).",
+    "context": "Recount Text: “Last Sunday, my family and I went to Pantai Parangtritis. We left home at 7:00 AM by car. The traffic was quite smooth, so we arrived at 8:30 AM. When we got there, the weather was sunny and breezy. My younger brother and I played in the sand and flew a kite, while my parents relaxed under an umbrella. Before going home at 3:00 PM, we bought some fried fish and fresh coconut water. We felt tired, but it was an unforgettable weekend.”"
+  },
+  {
+    "id": "inggris-6",
+    "subject": "inggris",
+    "number": 6,
+    "topic": "Vocabulary - PG - L2",
+    "type": "pg",
+    "stem": "The word \"unforgettable\" in the last sentence is closest in meaning to...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boring"
+      },
+      {
+        "id": "B",
+        "text": "Terrible"
+      },
+      {
+        "id": "C",
+        "text": "Memorable"
+      },
+      {
+        "id": "D",
+        "text": "Ordinary"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Unforgettable (tak terlupakan) bersinonim dengan memorable (mengesankan).",
+    "context": "Recount Text: “Last Sunday, my family and I went to Pantai Parangtritis. We left home at 7:00 AM by car. The traffic was quite smooth, so we arrived at 8:30 AM. When we got there, the weather was sunny and breezy. My younger brother and I played in the sand and flew a kite, while my parents relaxed under an umbrella. Before going home at 3:00 PM, we bought some fried fish and fresh coconut water. We felt tired, but it was an unforgettable weekend.”"
+  },
+  {
+    "id": "inggris-7",
+    "subject": "inggris",
+    "number": 7,
+    "topic": "Grammar / Present Continuous - PG - L1",
+    "type": "pg",
+    "stem": "Look! The students ______ football on the school field right now.",
+    "options": [
+      {
+        "id": "A",
+        "text": "play"
+      },
+      {
+        "id": "B",
+        "text": "played"
+      },
+      {
+        "id": "C",
+        "text": "have played"
+      },
+      {
+        "id": "D",
+        "text": "are playing"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Penanda \"Look!\" dan \"right now\" menunjukkan Present Continuous Tense (are playing)."
+  },
+  {
+    "id": "inggris-8",
+    "subject": "inggris",
+    "number": 8,
+    "topic": "Grammar / Conjunction - PG - L2",
+    "type": "pg",
+    "stem": "Rani could not attend the study group yesterday ______ she had a fever.",
+    "options": [
+      {
+        "id": "A",
+        "text": "because"
+      },
+      {
+        "id": "B",
+        "text": "although"
+      },
+      {
+        "id": "C",
+        "text": "so"
+      },
+      {
+        "id": "D",
+        "text": "unless"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Because menyatakan sebab (absen karena demam)."
+  },
+  {
+    "id": "inggris-9",
+    "subject": "inggris",
+    "number": 9,
+    "topic": "Grammar / Comparative Degree - PG - L2",
+    "type": "pg",
+    "stem": "Mount Everest is ______ than Mount Kilimanjaro.",
+    "options": [
+      {
+        "id": "A",
+        "text": "high"
+      },
+      {
+        "id": "B",
+        "text": "higher"
+      },
+      {
+        "id": "C",
+        "text": "highest"
+      },
+      {
+        "id": "D",
+        "text": "more high"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Ada kata than → comparative degree dari high adalah higher."
+  },
+  {
+    "id": "inggris-10",
+    "subject": "inggris",
+    "number": 10,
+    "topic": "Dialogue / Congratulating - PG - L2",
+    "type": "pg",
+    "stem": "Complete the dialogue below: Sinta: \"Hi, Budi. I heard you won the regional English Speech Contest!\" Budi: \"Yes, I got the first place.\" Sinta: \"______ I'm really proud of you!\"",
+    "options": [
+      {
+        "id": "A",
+        "text": "I'm sorry to hear that."
+      },
+      {
+        "id": "B",
+        "text": "You should try harder next time."
+      },
+      {
+        "id": "C",
+        "text": "Congratulations on your achievement!"
+      },
+      {
+        "id": "D",
+        "text": "Never mind, it's okay."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Ungkapan selamat (Congratulations on your achievement!) tepat merespons kemenangan lomba."
+  },
+  {
+    "id": "inggris-11",
+    "subject": "inggris",
+    "number": 11,
+    "topic": "Procedure / Health Habits - PGK - L3",
+    "type": "pgk",
+    "stem": "How to stay healthy during exam week. Choose all CORRECT recommendations based on good health habits (more than one answer):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Drink enough water every day to stay hydrated."
+      },
+      {
+        "id": "B",
+        "text": "Stay up all night without sleeping before every exam."
+      },
+      {
+        "id": "C",
+        "text": "Eat balanced meals with fruits and vegetables."
+      },
+      {
+        "id": "D",
+        "text": "Take short breaks while studying to refresh your mind. Once upon a time, in a quiet village, lived a poor woodcutter named Rudi. One afternoon, while chopping wood near a river, his iron axe slipped from his hands and sank into the deep water. Rudi sat on the riverbank crying because it was his only tool to earn a living. Suddenly, a wise river spirit appeared holding a golden axe. \"Is this yours?\" asked the spirit. Rudi shook his head honestly, \"No, mine is just an old iron axe.\" The spirit then showed a silver axe, and Rudi again said no. Finally, the spirit brought up the old iron axe. \"Yes, that is mine!\" Rudi smiled warmly. Impressed by his honesty, the spirit gave Rudi all three axes as a reward."
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Begadang semalaman (B) menurunkan kesehatan dan konsentrasi saat ujian."
+  },
+  {
+    "id": "inggris-12",
+    "subject": "inggris",
+    "number": 12,
+    "topic": "Main Information - PG - L1",
+    "type": "pg",
+    "stem": "Why did Rudi cry beside the river?",
+    "options": [
+      {
+        "id": "A",
+        "text": "He lost his only iron axe in the river."
+      },
+      {
+        "id": "B",
+        "text": "He got lost in the forest."
+      },
+      {
+        "id": "C",
+        "text": "The spirit refused to speak to him."
+      },
+      {
+        "id": "D",
+        "text": "He was afraid of the deep water."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Rudi menangis karena kehilangan satu-satunya kapak besinya di sungai.",
+    "context": "Narrative Text: “Once upon a time, in a quiet village, lived a poor woodcutter named Rudi. One afternoon, while chopping wood near a river, his iron axe slipped from his hands and sank into the deep water. Rudi sat on the riverbank crying because it was his only tool to earn a living. Suddenly, a wise river spirit appeared holding a golden axe. ‘Is this yours?’ asked the spirit. Rudi shook his head honestly, ‘No, mine is just an old iron axe.’ The spirit then showed a silver axe, and Rudi again said no. Finally, the spirit brought up the old iron axe. ‘Yes, that is mine!’ Rudi smiled warmly. Impressed by his honesty, the spirit gave Rudi all three axes as a reward.”"
+  },
+  {
+    "id": "inggris-13",
+    "subject": "inggris",
+    "number": 13,
+    "topic": "Character Trait - PG - L2",
+    "type": "pg",
+    "stem": "Which word best describes Rudi's character in the story?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Greedy"
+      },
+      {
+        "id": "B",
+        "text": "Honest"
+      },
+      {
+        "id": "C",
+        "text": "Selfish"
+      },
+      {
+        "id": "D",
+        "text": "Lazy"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Rudi menolak kapak emas dan perak karena bukan miliknya (Honest = jujur).",
+    "context": "Narrative Text: “Once upon a time, in a quiet village, lived a poor woodcutter named Rudi. One afternoon, while chopping wood near a river, his iron axe slipped from his hands and sank into the deep water. Rudi sat on the riverbank crying because it was his only tool to earn a living. Suddenly, a wise river spirit appeared holding a golden axe. ‘Is this yours?’ asked the spirit. Rudi shook his head honestly, ‘No, mine is just an old iron axe.’ The spirit then showed a silver axe, and Rudi again said no. Finally, the spirit brought up the old iron axe. ‘Yes, that is mine!’ Rudi smiled warmly. Impressed by his honesty, the spirit gave Rudi all three axes as a reward.”"
+  },
+  {
+    "id": "inggris-14",
+    "subject": "inggris",
+    "number": 14,
+    "topic": "Moral Value - PG - L2",
+    "type": "pg",
+    "stem": "What is the moral message of the story?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Gold is always better than iron."
+      },
+      {
+        "id": "B",
+        "text": "Never work near a deep river."
+      },
+      {
+        "id": "C",
+        "text": "Always ask strangers for help."
+      },
+      {
+        "id": "D",
+        "text": "Honesty brings unexpected rewards."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Kejujuran Rudi mendatangkan hadiah tak terduga (ketiga kapak).",
+    "context": "Narrative Text: “Once upon a time, in a quiet village, lived a poor woodcutter named Rudi. One afternoon, while chopping wood near a river, his iron axe slipped from his hands and sank into the deep water. Rudi sat on the riverbank crying because it was his only tool to earn a living. Suddenly, a wise river spirit appeared holding a golden axe. ‘Is this yours?’ asked the spirit. Rudi shook his head honestly, ‘No, mine is just an old iron axe.’ The spirit then showed a silver axe, and Rudi again said no. Finally, the spirit brought up the old iron axe. ‘Yes, that is mine!’ Rudi smiled warmly. Impressed by his honesty, the spirit gave Rudi all three axes as a reward.”"
+  },
+  {
+    "id": "inggris-15",
+    "subject": "inggris",
+    "number": 15,
+    "topic": "Narrative Comprehension - Kategori True/False - L3",
+    "type": "bs",
+    "stem": "Based on the story of Rudi and the river spirit, decide whether each statement is true or false.",
+    "options": [],
+    "answer": [
+      "F",
+      "T",
+      "F"
+    ],
+    "statements": [
+      "The first axe shown by the spirit was made of silver.",
+      "Rudi refused the golden and silver axes because they did not belong to him.",
+      "In the end, Rudi received only his old iron axe back."
+    ],
+    "explanation": "Kapak pertama emas, bukan perak (False); Rudi menolak emas & perak karena bukan miliknya (True); di akhir Rudi menerima ketiga kapak, bukan hanya kapak besi (False).",
+    "context": "Narrative Text: “Once upon a time, in a quiet village, lived a poor woodcutter named Rudi. One afternoon, while chopping wood near a river, his iron axe slipped from his hands and sank into the deep water. Rudi sat on the riverbank crying because it was his only tool to earn a living. Suddenly, a wise river spirit appeared holding a golden axe. ‘Is this yours?’ asked the spirit. Rudi shook his head honestly, ‘No, mine is just an old iron axe.’ The spirit then showed a silver axe, and Rudi again said no. Finally, the spirit brought up the old iron axe. ‘Yes, that is mine!’ Rudi smiled warmly. Impressed by his honesty, the spirit gave Rudi all three axes as a reward.”"
+  },
+  {
+    "id": "inggris-16",
+    "subject": "inggris",
+    "number": 16,
+    "topic": "Goal of Text - PG - L1",
+    "type": "pg",
+    "stem": "What is the goal of the text?",
+    "options": [
+      {
+        "id": "A",
+        "text": "To explain how to prepare warm honey lemon water."
+      },
+      {
+        "id": "B",
+        "text": "To persuade readers to buy fresh lemons."
+      },
+      {
+        "id": "C",
+        "text": "To describe the taste of honey in detail."
+      },
+      {
+        "id": "D",
+        "text": "To tell a story about drinking warm water."
+      }
+    ],
+    "answer": "A",
+    "explanation": "Teks prosedur bertujuan menjelaskan cara membuat air hangat lemon madu.",
+    "context": "Procedure Text — How to Make Warm Honey Lemon Water. Ingredients: 1 fresh lemon, 2 teaspoons of honey, 1 glass of warm water. Steps: Wash the lemon thoroughly; cut it in half and squeeze the juice into a glass; pour warm (not boiling) water into the glass to preserve nutrients in the honey; add honey and stir until it dissolves; serve while warm."
+  },
+  {
+    "id": "inggris-17",
+    "subject": "inggris",
+    "number": 17,
+    "topic": "Detailed Reason - PG - L2",
+    "type": "pg",
+    "stem": "Why should we use warm water instead of boiling water?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boiling water makes the lemon sour."
+      },
+      {
+        "id": "B",
+        "text": "Warm water dissolves honey slower."
+      },
+      {
+        "id": "C",
+        "text": "To keep the nutrients inside the honey intact."
+      },
+      {
+        "id": "D",
+        "text": "Cold glasses will break with warm water."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Air hangat dipilih \"to preserve the nutrients in the honey.\"",
+    "context": "Procedure Text — How to Make Warm Honey Lemon Water. Ingredients: 1 fresh lemon, 2 teaspoons of honey, 1 glass of warm water. Steps: Wash the lemon thoroughly; cut it in half and squeeze the juice into a glass; pour warm (not boiling) water into the glass to preserve nutrients in the honey; add honey and stir until it dissolves; serve while warm."
+  },
+  {
+    "id": "inggris-18",
+    "subject": "inggris",
+    "number": 18,
+    "topic": "Vocabulary - PG - L2",
+    "type": "pg",
+    "stem": "The word \"dissolves\" in step 4 is closest in meaning to...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Freezes"
+      },
+      {
+        "id": "B",
+        "text": "Floats on top"
+      },
+      {
+        "id": "C",
+        "text": "Turns hard"
+      },
+      {
+        "id": "D",
+        "text": "Melts and mixes into liquid Komodo National Park, located in East Nusa Tenggara, Indonesia, is famous as the natural habitat of the Komodo dragon, the largest living lizard on Earth. The park consists of three major islands—Komodo, Rinca, and Padar—along with many smaller islets. Besides wildlife on land, the park also offers breathtaking coral reefs, pink sandy beaches, and clear turquoise water, making it a popular destination for divers and nature lovers from around the world."
+      }
+    ],
+    "answer": "D",
+    "explanation": "Dissolves (larut) bermakna mencair/tercampur rata dalam cairan.",
+    "context": "Procedure Text — How to Make Warm Honey Lemon Water. Ingredients: 1 fresh lemon, 2 teaspoons of honey, 1 glass of warm water. Steps: Wash the lemon thoroughly; cut it in half and squeeze the juice into a glass; pour warm (not boiling) water into the glass to preserve nutrients in the honey; add honey and stir until it dissolves; serve while warm."
+  },
+  {
+    "id": "inggris-19",
+    "subject": "inggris",
+    "number": 19,
+    "topic": "Detailed Information - PG - L1",
+    "type": "pg",
+    "stem": "What are the three major islands in Komodo National Park?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bali, Lombok, and Sumba"
+      },
+      {
+        "id": "B",
+        "text": "Komodo, Rinca, and Padar"
+      },
+      {
+        "id": "C",
+        "text": "Java, Sumatra, and Sulawesi"
+      },
+      {
+        "id": "D",
+        "text": "Padar, Flores, and Timor"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Tiga pulau utamanya adalah Komodo, Rinca, dan Padar.",
+    "context": "Descriptive Text: “Komodo National Park, located in East Nusa Tenggara, Indonesia, is famous as the natural habitat of the Komodo dragon, the largest living lizard on Earth. The park consists of three major islands—Komodo, Rinca, and Padar—along with many smaller islets. Besides wildlife on land, the park also offers breathtaking coral reefs, pink sandy beaches, and clear turquoise water, making it a popular destination for divers and nature lovers from around the world.”"
+  },
+  {
+    "id": "inggris-20",
+    "subject": "inggris",
+    "number": 20,
+    "topic": "Reference Word - PG - L2",
+    "type": "pg",
+    "stem": "The word \"it\" in \"making it a popular destination\" refers to...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Komodo National Park"
+      },
+      {
+        "id": "B",
+        "text": "The Komodo dragon"
+      },
+      {
+        "id": "C",
+        "text": "East Nusa Tenggara"
+      },
+      {
+        "id": "D",
+        "text": "The largest living lizard"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kata it merujuk kembali pada Komodo National Park sebagai destinasi wisata.",
+    "context": "Descriptive Text: “Komodo National Park, located in East Nusa Tenggara, Indonesia, is famous as the natural habitat of the Komodo dragon, the largest living lizard on Earth. The park consists of three major islands—Komodo, Rinca, and Padar—along with many smaller islets. Besides wildlife on land, the park also offers breathtaking coral reefs, pink sandy beaches, and clear turquoise water, making it a popular destination for divers and nature lovers from around the world.”"
+  },
+  {
+    "id": "inggris-21",
+    "subject": "inggris",
+    "number": 21,
+    "topic": "Reading Comprehension - PGK - L3",
+    "type": "pgk",
+    "stem": "Which statements are TRUE based on the text? (More than one answer):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Komodo National Park is located in East Nusa Tenggara."
+      },
+      {
+        "id": "B",
+        "text": "The park only offers land attractions without marine life."
+      },
+      {
+        "id": "C",
+        "text": "The Komodo dragon is described as the largest living lizard on Earth."
+      },
+      {
+        "id": "D",
+        "text": "Padar is one of the park's three major islands."
+      }
+    ],
+    "answer": [
+      "A",
+      "C",
+      "D"
+    ],
+    "explanation": "Pernyataan B salah karena taman nasional ini juga memiliki terumbu karang dan wisata bahari.",
+    "context": "Descriptive Text: “Komodo National Park, located in East Nusa Tenggara, Indonesia, is famous as the natural habitat of the Komodo dragon, the largest living lizard on Earth. The park consists of three major islands—Komodo, Rinca, and Padar—along with many smaller islets. Besides wildlife on land, the park also offers breathtaking coral reefs, pink sandy beaches, and clear turquoise water, making it a popular destination for divers and nature lovers from around the world.”"
+  },
+  {
+    "id": "inggris-22",
+    "subject": "inggris",
+    "number": 22,
+    "topic": "Product Label - PG - L2",
+    "type": "pg",
+    "stem": "Instant Oat Drink (Per Serving: 35 g) | Calories: 140 kcal | Sugar: 6 g | Fiber: 4 g | Storage: Keep in a cool, dry place. Best Before: 20 November 2027. What should consumers do to keep the product in good condition?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Store it in a hot kitchen cabinet."
+      },
+      {
+        "id": "B",
+        "text": "Consume it after November 2027."
+      },
+      {
+        "id": "C",
+        "text": "Keep it in a cool and dry place."
+      },
+      {
+        "id": "D",
+        "text": "Mix it with cold oil before drinking."
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pada label tertulis \"Storage: Keep in a cool, dry place.\""
+  },
+  {
+    "id": "inggris-23",
+    "subject": "inggris",
+    "number": 23,
+    "topic": "Grammar / Simple Past Tense - PG - L1",
+    "type": "pg",
+    "stem": "My sister ______ a delicious chocolate cake for my birthday last night.",
+    "options": [
+      {
+        "id": "A",
+        "text": "bake"
+      },
+      {
+        "id": "B",
+        "text": "bakes"
+      },
+      {
+        "id": "C",
+        "text": "is baking"
+      },
+      {
+        "id": "D",
+        "text": "baked"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Penanda \"last night\" memakai Simple Past Tense (baked)."
+  },
+  {
+    "id": "inggris-24",
+    "subject": "inggris",
+    "number": 24,
+    "topic": "Grammar / Passive Voice - PG - L2",
+    "type": "pg",
+    "stem": "The school library ______ by the students every afternoon after class.",
+    "options": [
+      {
+        "id": "A",
+        "text": "cleans"
+      },
+      {
+        "id": "B",
+        "text": "is visited"
+      },
+      {
+        "id": "C",
+        "text": "visiting"
+      },
+      {
+        "id": "D",
+        "text": "visited"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Kalimat pasif Simple Present dengan by the students: is visited."
+  },
+  {
+    "id": "inggris-25",
+    "subject": "inggris",
+    "number": 25,
+    "topic": "Grammar / Modal Verb - PG - L1",
+    "type": "pg",
+    "stem": "All riders ______ wear a helmet when riding a motorcycle on the road for safety.",
+    "options": [
+      {
+        "id": "A",
+        "text": "must"
+      },
+      {
+        "id": "B",
+        "text": "may not"
+      },
+      {
+        "id": "C",
+        "text": "shouldn't"
+      },
+      {
+        "id": "D",
+        "text": "needn't"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Must menyatakan kewajiban keselamatan mengenakan helm saat berkendara."
+  },
+  {
+    "id": "inggris-26",
+    "subject": "inggris",
+    "number": 26,
+    "topic": "Grammar / Preposition of Time - PG - L1",
+    "type": "pg",
+    "stem": "The English debate competition will start ______ 9:00 AM ______ Monday.",
+    "options": [
+      {
+        "id": "A",
+        "text": "on; at"
+      },
+      {
+        "id": "B",
+        "text": "in; on"
+      },
+      {
+        "id": "C",
+        "text": "at; in"
+      },
+      {
+        "id": "D",
+        "text": "at; on"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Jam menggunakan at (at 9:00 AM) dan hari menggunakan on (on Monday)."
+  },
+  {
+    "id": "inggris-27",
+    "subject": "inggris",
+    "number": 27,
+    "topic": "Dialogue / Asking & Giving Opinion - PG - L2",
+    "type": "pg",
+    "stem": "Dina: \"What do you think of our new school recycling program?\" Eko: \"______ It helps reduce plastic waste significantly.\"",
+    "options": [
+      {
+        "id": "A",
+        "text": "I think it is very useful."
+      },
+      {
+        "id": "B",
+        "text": "I'm sorry to hear that."
+      },
+      {
+        "id": "C",
+        "text": "Wait a minute, please."
+      },
+      {
+        "id": "D",
+        "text": "Happy birthday to you!"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Eko memberi tanggapan positif (I think it is very useful) sesuai alasan pada kalimat berikutnya."
+  },
+  {
+    "id": "inggris-28",
+    "subject": "inggris",
+    "number": 28,
+    "topic": "Short Message - Kategori True/False - L2",
+    "type": "bs",
+    "stem": "Based on Nabila’s short message, decide whether each statement is true or false.",
+    "options": [],
+    "answer": [
+      "T",
+      "F",
+      "T"
+    ],
+    "statements": [
+      "Nabila sent the message to cancel today's study meeting.",
+      "Nabila is sick and staying at home.",
+      "Nabila suggested meeting the next day at 3 PM."
+    ],
+    "explanation": "Membatalkan pertemuan hari ini (True); yang ke klinik adalah ibunya yang ia temani, bukan Nabila sakit di rumah (False); mengusulkan besok pukul 3 PM (True)."
+  },
+  {
+    "id": "inggris-29",
+    "subject": "inggris",
+    "number": 29,
+    "topic": "Grammar / Superlative Degree - PG - L2",
+    "type": "pg",
+    "stem": "Among all the runners in the race, Andi ran the ______ and finished first.",
+    "options": [
+      {
+        "id": "A",
+        "text": "fast"
+      },
+      {
+        "id": "B",
+        "text": "faster"
+      },
+      {
+        "id": "C",
+        "text": "fastest"
+      },
+      {
+        "id": "D",
+        "text": "more fast"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Penanda Among all dan the memakai superlative degree (fastest)."
+  },
+  {
+    "id": "inggris-30",
+    "subject": "inggris",
+    "number": 30,
+    "topic": "Digital Safety Habits - PGK - L3",
+    "type": "pgk",
+    "stem": "Choose all CORRECT rules for staying safe online as a student (more than one answer):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Never share your passwords or home address with strangers."
+      },
+      {
+        "id": "B",
+        "text": "Think carefully before posting personal photos publicly."
+      },
+      {
+        "id": "C",
+        "text": "Click on suspicious links promising free game prizes."
+      },
+      {
+        "id": "D",
+        "text": "Tell a trusted parent or teacher if someone sends harmful messages online. & Fungsi, Geometri & Pengukuran, Transformasi, Statistika & Peluang."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Kalimat (I) tanda tanya di dalam petik sudah tepat (Benar); kalimat (II) tanda titik dua untuk pemerincian tepat (Benar); kalimat (III) sebelum \"tetapi\" seharusnya tanda koma (,), bukan titik koma (;) (Salah)."
+  },
+  {
+    "id": "matematika-1",
+    "subject": "matematika",
+    "number": 1,
+    "topic": "Bilangan Bulat - PG - L1",
+    "type": "pg",
+    "stem": "Suhu di dalam ruang pendingin pada pukul 08.00 adalah -4°C. Saat terjadi pemadaman listrik, suhu di dalam ruangan naik 3°C setiap 15 menit. Jika listrik padam selama 1 jam, berapakah suhu di dalam ruang pendingin pada pukul 09.00?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4°C"
+      },
+      {
+        "id": "B",
+        "text": "8°C"
+      },
+      {
+        "id": "C",
+        "text": "12°C"
+      },
+      {
+        "id": "D",
+        "text": "16°C"
+      }
+    ],
+    "answer": "B",
+    "explanation": "1 jam = 60 menit = 4 × 15 menit. Kenaikan suhu = 4 × 3°C = 12°C. Suhu akhir = -4°C + 12°C = 8°C."
+  },
+  {
+    "id": "matematika-2",
+    "subject": "matematika",
+    "number": 2,
+    "topic": "Pecahan / Operasi Campuran - PG - L2",
+    "type": "pg",
+    "stem": "Ibu membeli 2 1/2 kg tepung terigu. Sebanyak 3/4 kg digunakan untuk membuat kue bolu, lalu Ibu membeli lagi 1/2 kg. Berat tepung terigu yang dimiliki Ibu sekarang adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "2 1/4 kg"
+      },
+      {
+        "id": "B",
+        "text": "1 3/4 kg"
+      },
+      {
+        "id": "C",
+        "text": "2 1/2 kg"
+      },
+      {
+        "id": "D",
+        "text": "3 1/4 kg"
+      }
+    ],
+    "answer": "A",
+    "explanation": "2 1/2 - 3/4 + 1/2 = 10/4 - 3/4 + 2/4 = 9/4 kg = 2 1/4 kg."
+  },
+  {
+    "id": "matematika-3",
+    "subject": "matematika",
+    "number": 3,
+    "topic": "Bilangan Berpangkat & Akar - PG - L2",
+    "type": "pg",
+    "stem": "Hasil dari 2³ × √64 ÷ 4² adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "8"
+      },
+      {
+        "id": "C",
+        "text": "16"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      }
+    ],
+    "answer": "D",
+    "explanation": "2³ × √64 ÷ 4² = 8 × 8 ÷ 16 = 64 ÷ 16 = 4."
+  },
+  {
+    "id": "matematika-4",
+    "subject": "matematika",
+    "number": 4,
+    "topic": "Aritmetika Sosial / Diskon & Voucher - PG - L2",
+    "type": "pg",
+    "stem": "Sebuah toko buku memberikan diskon 20% untuk pembelian buku paket pelajaran. Raka membeli sebuah buku paket dengan harga banderol Rp125.000,00. Karena menggunakan voucher pelanggan, ia mendapat potongan tambahan sebesar Rp10.000,00 setelah diskon. Berapa total uang yang harus dibayar Raka?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp85.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp90.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp95.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp100.000,00"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Diskon 20% × Rp125.000 = Rp25.000 → sisa Rp100.000. Dikurangi voucher Rp10.000 = Rp90.000,00."
+  },
+  {
+    "id": "matematika-5",
+    "subject": "matematika",
+    "number": 5,
+    "topic": "Aritmetika Sosial / Bunga Tunggal - PG - L2",
+    "type": "pg",
+    "stem": "Dani menabung di bank sebesar Rp1.200.000,00 dengan suku bunga tunggal 6% per tahun. Berapa jumlah tabungan Dani setelah 8 bulan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp1.236.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp1.260.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp1.248.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp1.272.000,00"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Bunga 8 bulan = (8/12) × (6/100) × Rp1.200.000 = Rp48.000. Total = Rp1.248.000,00."
+  },
+  {
+    "id": "matematika-6",
+    "subject": "matematika",
+    "number": 6,
+    "topic": "Perbandingan Senilai - PG - L2",
+    "type": "pg",
+    "stem": "Perbandingan uang saku Bima, Citra, dan Dito adalah 2 : 3 : 5. Jika selisih uang saku Dito dan Bima adalah Rp36.000,00, jumlah uang saku mereka bertiga adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp96.000,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp108.000,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp120.000,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp144.000,00"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Selisih rasio Dito - Bima = 5 - 2 = 3 bagian = Rp36.000 → 1 bagian = Rp12.000. Jumlah = (2+3+5) × Rp12.000 = Rp120.000,00."
+  },
+  {
+    "id": "matematika-7",
+    "subject": "matematika",
+    "number": 7,
+    "topic": "Perbandingan Berbalik Nilai - PG - L3",
+    "type": "pg",
+    "stem": "Pembangunan sebuah jembatan direncanakan selesai dalam 30 hari oleh 12 pekerja. Jika pekerjaan harus selesai dalam waktu 20 hari, berapa tambahan pekerja yang diperlukan?",
+    "options": [
+      {
+        "id": "A",
+        "text": "6 pekerja"
+      },
+      {
+        "id": "B",
+        "text": "4 pekerja"
+      },
+      {
+        "id": "C",
+        "text": "8 pekerja"
+      },
+      {
+        "id": "D",
+        "text": "18 pekerja"
+      }
+    ],
+    "answer": "A",
+    "explanation": "30 × 12 = 20 × P → P = 360 ÷ 20 = 18 pekerja. Tambahan pekerja = 18 - 12 = 6 pekerja."
+  },
+  {
+    "id": "matematika-8",
+    "subject": "matematika",
+    "number": 8,
+    "topic": "Pola Bilangan - PGK - L3",
+    "type": "pgk",
+    "stem": "Perhatikan barisan bilangan: 3, 7, 11, 15, 19, ... Berdasarkan barisan tersebut, pilihlah semua pernyataan yang BENAR (bisa lebih dari satu):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Suku ke-10 dari barisan tersebut adalah 39."
+      },
+      {
+        "id": "B",
+        "text": "Beda antar suku yang berurutan adalah 4."
+      },
+      {
+        "id": "C",
+        "text": "Rumus suku ke-n barisan tersebut adalah Un = 4n + 1."
+      },
+      {
+        "id": "D",
+        "text": "Jumlah 5 suku pertama barisan tersebut adalah 55."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Beda b = 4 (B benar); rumus Un = 3 + 4(n - 1) = 4n - 1 (C salah); U10 = 4(10) - 1 = 39 (A benar); S5 = 3+7+11+15+19 = 55 (D benar)."
+  },
+  {
+    "id": "matematika-9",
+    "subject": "matematika",
+    "number": 9,
+    "topic": "Operasi Bentuk Aljabar - PG - L1",
+    "type": "pg",
+    "stem": "Bentuk sederhana dari 3(2x - 4) - 2(x - 5) adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "4x - 22"
+      },
+      {
+        "id": "B",
+        "text": "4x - 2"
+      },
+      {
+        "id": "C",
+        "text": "4x + 2"
+      },
+      {
+        "id": "D",
+        "text": "8x - 2"
+      }
+    ],
+    "answer": "B",
+    "explanation": "2) — 3(2x - 4) - 2(x - 5) = 6x - 12 - 2x + 10 = 4x - 2."
+  },
+  {
+    "id": "matematika-10",
+    "subject": "matematika",
+    "number": 10,
+    "topic": "Persamaan Linear Satu Variabel / PLSV - PG - L2",
+    "type": "pg",
+    "stem": "Nilai x yang memenuhi persamaan 4x - 7 = 2x + 9 adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "4"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "8"
+      },
+      {
+        "id": "D",
+        "text": "10"
+      }
+    ],
+    "answer": "C",
+    "explanation": "4x - 7 = 2x + 9 → 2x = 16 → x = 8."
+  },
+  {
+    "id": "matematika-11",
+    "subject": "matematika",
+    "number": 11,
+    "topic": "Pertidaksamaan Linear Satu Variabel / PtLSV - PG - L2",
+    "type": "pg",
+    "stem": "Himpunan penyelesaian dari 3x + 5 < 17 untuk x bilangan cacah adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "{1, 2, 3, 4}"
+      },
+      {
+        "id": "B",
+        "text": "{1, 2, 3}"
+      },
+      {
+        "id": "C",
+        "text": "{0, 1, 2, 3, 4}"
+      },
+      {
+        "id": "D",
+        "text": "{0, 1, 2, 3}"
+      }
+    ],
+    "answer": "D",
+    "explanation": "3x + 5 < 17 → 3x < 12 → x < 4. Bilangan cacah kurang dari 4 adalah {0, 1, 2, 3}."
+  },
+  {
+    "id": "matematika-12",
+    "subject": "matematika",
+    "number": 12,
+    "topic": "Sistem Persamaan Linear Dua Variabel / SPLDV - PG - L2",
+    "type": "pg",
+    "stem": "Di kantin sekolah, 2 gelas es teh dan 3 buah roti harganya Rp19.000,00. Sedangkan 3 gelas es teh dan 1 buah roti harganya Rp14.500,00. Jika Andi membeli 1 gelas es teh dan 2 buah roti, ia harus membayar...",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rp10.500,00"
+      },
+      {
+        "id": "B",
+        "text": "Rp11.500,00"
+      },
+      {
+        "id": "C",
+        "text": "Rp12.500,00"
+      },
+      {
+        "id": "D",
+        "text": "Rp13.000,00"
+      }
+    ],
+    "answer": "B",
+    "explanation": "2x + 3y = 19.000 dan 3x + y = 14.500 → diperoleh x (es teh) = 3.500 dan y (roti) = 4.000. Maka 1x + 2y = 3.500 + 8.000 = Rp11.500,00."
+  },
+  {
+    "id": "matematika-13",
+    "subject": "matematika",
+    "number": 13,
+    "topic": "Fungsi Linear - PG - L2",
+    "type": "pg",
+    "stem": "Diketahui suatu fungsi dirumuskan dengan f(x) = 3x - 5. Jika nilai f(a) = 16, maka nilai a adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "5"
+      },
+      {
+        "id": "B",
+        "text": "6"
+      },
+      {
+        "id": "C",
+        "text": "7"
+      },
+      {
+        "id": "D",
+        "text": "8"
+      }
+    ],
+    "answer": "C",
+    "explanation": "3a - 5 = 16 → 3a = 21 → a = 7."
+  },
+  {
+    "id": "matematika-14",
+    "subject": "matematika",
+    "number": 14,
+    "topic": "Gradien Garis Lurus - PG - L2",
+    "type": "pg",
+    "stem": "Gradien garis yang melalui titik A(2, 3) dan B(6, 11) adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "-2"
+      },
+      {
+        "id": "B",
+        "text": "1/2"
+      },
+      {
+        "id": "C",
+        "text": "4"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "answer": "D",
+    "explanation": "m = (y2 - y1) / (x2 - x1) = (11 - 3) / (6 - 2) = 8 / 4 = 2."
+  },
+  {
+    "id": "matematika-15",
+    "subject": "matematika",
+    "number": 15,
+    "topic": "Teorema Pythagoras - PG - L2",
+    "type": "pg",
+    "stem": "Sebuah tangga sepanjang 10 meter disandarkan pada dinding tembok yang tegak lurus dengan tanah. Jika jarak ujung bawah tangga ke dinding adalah 6 meter, tinggi dinding yang dicapai ujung atas tangga adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 meter"
+      },
+      {
+        "id": "B",
+        "text": "7,5 meter"
+      },
+      {
+        "id": "C",
+        "text": "8 meter"
+      },
+      {
+        "id": "D",
+        "text": "9 meter"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Pythagoras: tinggi = √(10² - 6²) = √(100 - 36) = √64 = 8 meter."
+  },
+  {
+    "id": "matematika-16",
+    "subject": "matematika",
+    "number": 16,
+    "topic": "Sudut & Garis - PG - L2",
+    "type": "pg",
+    "stem": "Dua buah sudut saling berpelurus. Jika besar sudut pertama adalah (3x + 15)° dan besar sudut kedua adalah (2x + 15)°, besar sudut pertama adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "75°"
+      },
+      {
+        "id": "B",
+        "text": "95°"
+      },
+      {
+        "id": "C",
+        "text": "105°"
+      },
+      {
+        "id": "D",
+        "text": "120°"
+      }
+    ],
+    "answer": "C",
+    "explanation": "(3x + 15) + (2x + 15) = 180 → 5x + 30 = 180 → x = 30. Sudut pertama = 3(30) + 15 = 105°."
+  },
+  {
+    "id": "matematika-17",
+    "subject": "matematika",
+    "number": 17,
+    "topic": "Luas Bangun Datar Gabungan - PG - L3",
+    "type": "pg",
+    "stem": "Sebuah taman berbentuk persegi panjang berukuran panjang 20 m dan lebar 14 m. Di dalamnya terdapat kolam ikan berbentuk lingkaran berdiameter 14 m (gunakan π = 22/7). Luas taman di luar kolam adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "126 m²"
+      },
+      {
+        "id": "B",
+        "text": "112 m²"
+      },
+      {
+        "id": "C",
+        "text": "154 m²"
+      },
+      {
+        "id": "D",
+        "text": "216 m²"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Luas taman = 20 × 14 = 280 m². Luas kolam (r = 7 m) = (22/7) × 7 × 7 = 154 m². Sisa = 280 - 154 = 126 m²."
+  },
+  {
+    "id": "matematika-18",
+    "subject": "matematika",
+    "number": 18,
+    "topic": "Bangun Ruang / Balok - PG - L3",
+    "type": "pg",
+    "stem": "Sebuah akuarium berbentuk balok memiliki panjang 60 cm, lebar 40 cm, dan tinggi 50 cm. Akuarium tersebut akan diisi air hingga ketinggian 3/4 dari tinggi akuarium. Volume air yang diperlukan adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "60 liter"
+      },
+      {
+        "id": "B",
+        "text": "80 liter"
+      },
+      {
+        "id": "C",
+        "text": "90 liter"
+      },
+      {
+        "id": "D",
+        "text": "120 liter"
+      }
+    ],
+    "answer": "C",
+    "explanation": "Volume penuh = 60 × 40 × 50 = 120.000 cm³ = 120 liter. Volume 3/4 bagian = 3/4 × 120 = 90 liter."
+  },
+  {
+    "id": "matematika-19",
+    "subject": "matematika",
+    "number": 19,
+    "topic": "Bangun Ruang / Tabung - PG - L3",
+    "type": "pg",
+    "stem": "Sebuah kaleng berbentuk tabung memiliki jari-jari alas 7 cm dan tinggi 10 cm (gunakan π = 22/7). Volume kaleng tersebut adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "770 cm³"
+      },
+      {
+        "id": "B",
+        "text": "1.240 cm³"
+      },
+      {
+        "id": "C",
+        "text": "2.200 cm³"
+      },
+      {
+        "id": "D",
+        "text": "1.540 cm³"
+      }
+    ],
+    "answer": "D",
+    "explanation": "V tabung = (22/7) × 7 × 7 × 10 = 154 × 10 = 1.540 cm³."
+  },
+  {
+    "id": "matematika-20",
+    "subject": "matematika",
+    "number": 20,
+    "topic": "Kesebangunan - PG - L3",
+    "type": "pg",
+    "stem": "Sebuah foto berukuran lebar 6 cm dan tinggi 8 cm diperbesar secara sebangun sehingga lebarnya menjadi 15 cm. Tinggi foto setelah diperbesar adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 cm"
+      },
+      {
+        "id": "B",
+        "text": "17 cm"
+      },
+      {
+        "id": "C",
+        "text": "18 cm"
+      },
+      {
+        "id": "D",
+        "text": "24 cm"
+      }
+    ],
+    "answer": "A",
+    "explanation": "Kesebangunan: 6 / 15 = 8 / t → t = (15 × 8) / 6 = 20 cm."
+  },
+  {
+    "id": "matematika-21",
+    "subject": "matematika",
+    "number": 21,
+    "topic": "Transformasi Geometri - PGK - L3",
+    "type": "pgk",
+    "stem": "Diketahui titik P(3, -2). Pilihlah semua pernyataan hasil transformasi titik P yang BENAR (bisa lebih dari satu):",
+    "options": [
+      {
+        "id": "A",
+        "text": "Jika dicerminkan terhadap sumbu-X, bayangannya adalah P'(3, 2)."
+      },
+      {
+        "id": "B",
+        "text": "Jika dicerminkan terhadap sumbu-Y, bayangannya adalah P'(-3, -2)."
+      },
+      {
+        "id": "C",
+        "text": "Jika ditranslasi oleh T(2, 5), bayangannya adalah P'(5, 7)."
+      },
+      {
+        "id": "D",
+        "text": "Jika ditranslasi oleh T(-1, 4), bayangannya adalah P'(2, 2)."
+      }
+    ],
+    "answer": [
+      "A",
+      "B",
+      "D"
+    ],
+    "explanation": "Refleksi sumbu-X: (3, 2) (A benar); refleksi sumbu-Y: (-3, -2) (B benar); translasi T(2, 5): (5, 3) (C salah); translasi T(-1, 4): (2, 2) (D benar)."
+  },
+  {
+    "id": "matematika-22",
+    "subject": "matematika",
+    "number": 22,
+    "topic": "Statistika / Mean, Median, Modus - Kategori Benar/Salah - L3",
+    "type": "bs",
+    "stem": "Berdasarkan data nilai ulangan Matematika delapan siswa, tentukan benar atau salah untuk setiap pernyataan.",
+    "options": [],
+    "answer": [
+      "T",
+      "T",
+      "F"
+    ],
+    "statements": [
+      "Mean dari data tersebut adalah 80.",
+      "Median dari data tersebut adalah 80.",
+      "Modus dari data tersebut adalah 90."
+    ],
+    "explanation": "Data urut: 65, 70, 75, 80, 80, 80, 90, 100. Mean = 640 / 8 = 80 (Benar); Median = (80 + 80) / 2 = 80 (Benar); Modus = 80, bukan 90 (Salah)."
+  },
+  {
+    "id": "matematika-23",
+    "subject": "matematika",
+    "number": 23,
+    "topic": "Statistika / Rata-rata Gabungan - PG - L3",
+    "type": "pg",
+    "stem": "Rata-rata nilai ulangan 9 siswa adalah 75. Setelah nilai Bima digabungkan, rata-rata nilai ke-10 siswa menjadi 76. Berapakah nilai ulangan Bima?",
+    "options": [
+      {
+        "id": "A",
+        "text": "80"
+      },
+      {
+        "id": "B",
+        "text": "82"
+      },
+      {
+        "id": "C",
+        "text": "86"
+      },
+      {
+        "id": "D",
+        "text": "85"
+      }
+    ],
+    "answer": "D",
+    "explanation": "Jumlah awal = 9 × 75 = 675. Jumlah akhir = 10 × 76 = 760. Nilai Bima = 760 - 675 = 85."
+  },
+  {
+    "id": "matematika-24",
+    "subject": "matematika",
+    "number": 24,
+    "topic": "Peluang Dadu - PG - L2",
+    "type": "pg",
+    "stem": "Sebuah dadu bersisi enam dilempar sekali. Peluang munculnya mata dadu bilangan prima ganjil adalah...",
+    "options": [
+      {
+        "id": "A",
+        "text": "1/6"
+      },
+      {
+        "id": "B",
+        "text": "2/6"
+      },
+      {
+        "id": "C",
+        "text": "3/6"
+      },
+      {
+        "id": "D",
+        "text": "4/6"
+      }
+    ],
+    "answer": "B",
+    "explanation": "Bilangan prima ganjil pada dadu (1–6) adalah {3, 5}, ada 2 kejadian. Peluang = 2/6 = 1/3."
+  },
+  {
+    "id": "matematika-25",
+    "subject": "matematika",
+    "number": 25,
+    "topic": "Peluang Kantong Bola - Kategori Benar/Salah - L3",
+    "type": "bs",
+    "stem": "Berdasarkan komposisi bola di dalam kotak, tentukan benar atau salah untuk setiap pernyataan peluang.",
+    "options": [],
+    "answer": [
+      "T",
+      "T",
+      "F"
+    ],
+    "statements": [
+      "Peluang terambilnya bola merah adalah 1/3.",
+      "Peluang terambilnya bola biru adalah 1/2.",
+      "Peluang terambilnya bola kuning adalah 1/4."
+    ],
+    "explanation": "Total bola = 4 + 6 + 2 = 12. P(merah) = 4/12 = 1/3 (Benar); P(biru) = 6/12 = 1/2 (Benar); P(kuning) = 2/12 = 1/6, bukan 1/4 (Salah)."
+  }
+]
